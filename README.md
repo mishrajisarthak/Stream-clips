@@ -18,3 +18,7 @@ The device-only Codex automation is scheduled for 4 AM IST. It checks for new pu
 The computer must be awake, online, with Codex running for local scheduled work. New reports are added after processing. Previously reported videos should not be reanalysed merely to republish them. Existing user files must be preserved.
 
 Dates above are YouTube's upload dates and may differ from local broadcast dates. Thumbnails are displayed from YouTube's image URLs.
+
+## 2026 rewind
+
+[10-stream subtitle-first pilot](rewind/2026/pilot/README.md) — 23 candidate moments from 24.72 hours of source streams, with a [7-minute draft sequence and 15-minute expansion plan](rewind/2026/pilot/EDIT_PLAN.md). Gameplay, speaker identities and exact cut points still need video verification.

@@ -2,6 +2,8 @@
 
 Subtitle-first pilot for Its Mishraji. **10 public streams, 24.72 hours of source runtime, 23 candidates.** January, February, May, June, July, August, September, November and December are represented. This is a purposive sample, not a representative sample of all uploads or complete month-by-month coverage.
 
+**Rewind rule: every finished clip is at most 30 seconds.** Separated setup/payoff sections share the same 30-second budget. Durations below are the sum of the proposed source segments, before any additional pauses or transitions. Keep the finished result within the cap. These are unrendered subtitle-based cut suggestions.
+
 ## Read this first
 
 All ten available Hindi automatic caption tracks were searched locally. Selected dialogue windows were then reviewed for setups, payoffs and year-story connections. Continuous audio/video was not watched or listened to. Rankings reflect caption evidence, not finished edits. Source runtime is not the amount of video watched. Speaker labels, exact wording, visual action and precise cuts remain unverified.
@@ -26,7 +28,9 @@ Do not label November's “congrats for 1k” as 1,000 subscribers. The precedin
 
 **Comedy / banter** · 2026-01-02 · first-pick
 
-[00:06:43–00:06:57](https://www.youtube.com/watch?v=2Za75M5hiys&t=403s) — nyee sal but whi same masti wali stream || Valorant live #valorantlive
+**Proposed cut: 14 seconds total.** [00:06:43–00:06:57](https://www.youtube.com/watch?v=2Za75M5hiys&t=403s)
+
+Source: nyee sal but whi same masti wali stream || Valorant live #valorantlive
 
 Caption evidence: “मेरे साथ ऑफ स्ट्रीम खेलना चाहिए ... बक नहीं सकती ... आपकी स्ट्रीम में”
 
@@ -37,7 +41,9 @@ Edit note: Keep the invitation, reason and short response. Speaker identity is u
 
 **Comedy / banter** · 2026-02-28 · first-pick
 
-[00:44:50–00:45:15](https://www.youtube.com/watch?v=Knnh7TirFi8&t=2690s) — Week end party in Compitive || Valorant live #valorantlive
+**Proposed cut: 25 seconds total.** [00:44:50–00:45:15](https://www.youtube.com/watch?v=Knnh7TirFi8&t=2690s)
+
+Source: Week end party in Compitive || Valorant live #valorantlive
 
 Caption evidence: “कौन हंस रहा है ये बैकग्राउंड में ... वो मेरे पंखे की आवाज ... पीछे मुड़ के देख लो”
 
@@ -48,32 +54,35 @@ Edit note: Keep the denial and suggestion to look behind. No ghost, actual laugh
 
 **Comedy / callback** · 2026-02-28 · first-pick
 
-[01:29:53–01:30:24](https://www.youtube.com/watch?v=Knnh7TirFi8&t=5393s) — Week end party in Compitive || Valorant live #valorantlive
+**Proposed cut: 29 seconds total.** [01:30:03–01:30:23](https://www.youtube.com/watch?v=Knnh7TirFi8&t=5403s) + [01:32:24–01:32:33](https://www.youtube.com/watch?v=Knnh7TirFi8&t=5544s)
+
+Source: Week end party in Compitive || Valorant live #valorantlive
 
 Caption evidence: “गवर्नर साहब आप पीछे रहिए ... गवर्नर साहब फिर आप आगे आ गए”
 
-Edit note: Combine selected lines from the first window and the later apology. Do not imply the same round without checking.
-
-
-Later callback, [01:32:16–01:32:34](https://www.youtube.com/watch?v=Knnh7TirFi8&t=5536s): “गवर्नर साहब माफ कर दीजिए हमको”. These are separate source windows, not one continuous clip.
+Edit note: Combine selected lines from the first window and the later apology. Do not imply the same round without checking. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### C04 — Weak memory? Main kya bhool gaya?
 
 **Comedy / chat** · 2026-05-05 · first-pick
 
-[01:58:46–01:59:36](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=7126s) — 1k When ? ||  Valorant live #valorantlive #live
+**Proposed cut: 23 seconds total.** [01:58:48–01:59:04](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=7128s) + [01:59:29–01:59:36](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=7169s)
+
+Source: 1k When ? ||  Valorant live #valorantlive #live
 
 Caption evidence: “आपकी याददाश्त कमजोर है ... मैं क्या भूल गया ... पहले वाला मैसेज का रिप्लाई भूल जाते हो”
 
-Edit note: Keep the accusation, repeated confusion and explanation. Likely viewer-chat interaction, not confirmed teammate dialogue.
+Edit note: Keep the accusation, repeated confusion and explanation. Likely viewer-chat interaction, not confirmed teammate dialogue. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### C05 — Deathmatch ka ace count hoga?
 
 **Comedy / debate** · 2026-05-05 · reserve
 
-[05:04:32–05:04:57](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=18272s) — 1k When ? ||  Valorant live #valorantlive #live
+**Proposed cut: 25 seconds total.** [05:04:32–05:04:57](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=18272s)
+
+Source: 1k When ? ||  Valorant live #valorantlive #live
 
 Caption evidence: “डेथ मैच में एस किया हुआ एस माना जाएगा ... उसमें बड़े प्लेयर ... डायमंड लॉबी”
 
@@ -84,18 +93,22 @@ Edit note: Treat this as a debate/justification, not a verified ace by the creat
 
 **Gameplay lead / team** · 2026-05-05 · verification-needed
 
-[06:57:55–06:58:32](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=25075s) — 1k When ? ||  Valorant live #valorantlive #live
+**Proposed cut: 29 seconds total.** [06:58:03–06:58:32](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=25083s)
+
+Source: 1k When ? ||  Valorant live #valorantlive #live
 
 Caption evidence: “क्यूटी क्लब का एस है ... पीछे आइए ... हम आपका एस करवाएंगे ... आनंद आ गया”
 
-Edit note: The transcript points toward a teammate/Clove ace opportunity or result. Confirm the ace, player and full action on video. It is not verified best gameplay.
+Edit note: The transcript points toward a teammate/Clove ace opportunity or result. Confirm the ace, player and full action on video. It is not verified best gameplay. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### S01 — 1K ka sapna
 
 **Year story / ambition** · 2026-05-05 · first-pick
 
-[00:07:54–00:08:16](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=474s) — 1k When ? ||  Valorant live #valorantlive #live
+**Proposed cut: 22 seconds total.** [00:07:54–00:08:16](https://www.youtube.com/watch?v=nGdK_L6sCGE&t=474s)
+
+Source: 1k When ? ||  Valorant live #valorantlive #live
 
 Caption evidence: “क्या आज हम लोग वन के कर सकते हैं ... आज ... मुश्किल ... कल जरूर कर सकते हैं”
 
@@ -106,29 +119,35 @@ Edit note: Use as an aspiration. No 1,000-subscriber achievement is confirmed in
 
 **IRL / personality** · 2026-06-07 · first-pick
 
-[00:06:19–00:06:57](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=379s) — Aaj Cooking aa rhi hai bhaut zor se || #cooking #cookinglive #irllive
+**Proposed cut: 23 seconds total.** [00:06:19–00:06:27](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=379s) + [00:06:42–00:06:57](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=402s)
+
+Source: Aaj Cooking aa rhi hai bhaut zor se || #cooking #cookinglive #irllive
 
 Caption evidence: “घर जैसा स्वाद आएगा ... क्योंकि हम रहते हैं हॉस्टल में”
 
-Edit note: A warm introduction to the off-game side of the year. Shorten the recipe list and retain the hostel line.
+Edit note: A warm introduction to the off-game side of the year. Shorten the recipe list and retain the hostel line. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### I02 — Professional chef, cameraman ki class
 
 **IRL / comedy** · 2026-06-07 · first-pick
 
-[00:28:27–00:29:17](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=1707s) — Aaj Cooking aa rhi hai bhaut zor se || #cooking #cookinglive #irllive
+**Proposed cut: 26 seconds total.** [00:28:27–00:28:35](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=1707s) + [00:28:43–00:28:49](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=1723s) + [00:29:05–00:29:17](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=1745s)
+
+Source: Aaj Cooking aa rhi hai bhaut zor se || #cooking #cookinglive #irllive
 
 Caption evidence: “कैमरामैन ज़ूम करिए ... आप तो एकदम बैठ गए ... आप हमें मक्कारी करते हुए नजर आ रहे हैं”
 
-Edit note: Preserve the cooking demonstration and camera instructions. The camera movement and visible reactions have not been reviewed.
+Edit note: Preserve the cooking demonstration and camera instructions. The camera movement and visible reactions have not been reviewed. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### I03 — Music nahi, scene ki baat kar raha hoon
 
 **IRL / misunderstanding** · 2026-06-07 · reserve
 
-[00:58:14–00:58:40](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=3494s) — Aaj Cooking aa rhi hai bhaut zor se || #cooking #cookinglive #irllive
+**Proposed cut: 26 seconds total.** [00:58:14–00:58:40](https://www.youtube.com/watch?v=tRIBnWD4GtY&t=3494s)
+
+Source: Aaj Cooking aa rhi hai bhaut zor se || #cooking #cookinglive #irllive
 
 Caption evidence: “म्यूजिक लगाते हैं ... म्यूजिक को गाना ही बोलते हैं ... म्यूजिक की बात नहीं ... सीन की बात”
 
@@ -139,7 +158,9 @@ Edit note: Use the word-search and correction. Exact intended filmmaking term re
 
 **Comedy / gameplay mistake** · 2026-07-12 · first-pick
 
-[00:54:58–00:55:14](https://www.youtube.com/watch?v=ij_Qo3O_vuk&t=3298s) — Rank Reveal time || #valorantlive
+**Proposed cut: 16 seconds total.** [00:54:58–00:55:14](https://www.youtube.com/watch?v=ij_Qo3O_vuk&t=3298s)
+
+Source: Rank Reveal time || #valorantlive
 
 Caption evidence: “मैं ब्लाइंड करना भूल गया ... मैं स्काई खेल रहा हूं ... सॉरी”
 
@@ -150,7 +171,9 @@ Edit note: Keep the Skye admission and apology. The actual misplay needs visual 
 
 **Comedy / rank expectations** · 2026-07-12 · reserve
 
-[01:12:14–01:12:28](https://www.youtube.com/watch?v=ij_Qo3O_vuk&t=4334s) — Rank Reveal time || #valorantlive
+**Proposed cut: 14 seconds total.** [01:12:14–01:12:28](https://www.youtube.com/watch?v=ij_Qo3O_vuk&t=4334s)
+
+Source: Rank Reveal time || #valorantlive
 
 Caption evidence: “सिल्वर ही आएगा ... गोल्ड वन था ... ज्यादा क्या ही आएगा मेरा”
 
@@ -161,18 +184,22 @@ Edit note: This is a rank prediction, not confirmed placement. Can contrast with
 
 **Gameplay lead** · 2026-07-12 · verification-needed
 
-[00:23:30–00:24:17](https://www.youtube.com/watch?v=ij_Qo3O_vuk&t=1410s) — Rank Reveal time || #valorantlive
+**Proposed cut: 30 seconds total.** [00:23:47–00:24:17](https://www.youtube.com/watch?v=ij_Qo3O_vuk&t=1427s)
+
+Source: Rank Reveal time || #valorantlive
 
 Caption evidence: “लेट्स गो फर्स्ट क्लच ऑफ मेनी”
 
-Edit note: The line may be an in-game agent voice. Confirm who clutched and whether the action is worth including. No skill claim from captions alone.
+Edit note: The line may be an in-game agent voice. Confirm who clutched and whether the action is worth including. No skill claim from captions alone. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### C08 — Shift dabaya, crouch ho gaya
 
 **Comedy / controls** · 2026-08-15 · reserve
 
-[00:17:47–00:18:10](https://www.youtube.com/watch?v=X9EAyfDpvc8&t=1067s) — Bandit Only 100 wins  day 14  || #valorantlive #rankpush #challenge
+**Proposed cut: 23 seconds total.** [00:17:47–00:18:10](https://www.youtube.com/watch?v=X9EAyfDpvc8&t=1067s)
+
+Source: Bandit Only 100 wins  day 14  || #valorantlive #rankpush #challenge
 
 Caption evidence: “वॉक लेफ्ट शिफ्ट ... क्राउच होल्ड कंट्रोल ... मैं शिफ्ट मार रहा हूं तो क्राउच कर रहा है”
 
@@ -183,7 +210,9 @@ Edit note: A short wrong-controls gag. The challenge title provides context, not
 
 **Comedy / self-correction** · 2026-09-12 · first-pick
 
-[00:14:36–00:15:00](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=876s) — Time to Finish GOW 2  || God Of War 2 #storygame
+**Proposed cut: 24 seconds total.** [00:14:36–00:15:00](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=876s)
+
+Source: Time to Finish GOW 2  || God Of War 2 #storygame
 
 Caption evidence: “वाहियात मैकेनिक ... 2004 का गेम खेल रहा हूं ... नेवर माइंड माय बैड”
 
@@ -194,29 +223,35 @@ Edit note: The year is what the speaker/caption says. Do not use it as a factual
 
 **Comedy / reversal** · 2026-09-12 · first-pick
 
-[00:50:58–00:51:37](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3058s) — Time to Finish GOW 2  || God Of War 2 #storygame
+**Proposed cut: 27 seconds total.** [00:50:58–00:51:10](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3058s) + [00:51:16–00:51:26](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3076s) + [00:51:32–00:51:37](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3092s)
+
+Source: Time to Finish GOW 2  || God Of War 2 #storygame
 
 Caption evidence: “ऐसी मार मारूंगा ... तलवार ले ली ... मैं उसी के दम पे तो चल रहा”
 
-Edit note: A strong cold-open candidate. Dialogue suggests a reversal, but the sword-loss action and enemy identity require video verification.
+Edit note: A strong cold-open candidate. Dialogue suggests a reversal, but the sword-loss action and enemy identity require video verification. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### C11 — Clutch ke beech galat X
 
 **Comedy / failed play** · 2026-09-12 · first-pick
 
-[01:02:40–01:03:29](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3760s) — Time to Finish GOW 2  || God Of War 2 #storygame
+**Proposed cut: 27 seconds total.** [01:02:50–01:03:12](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3770s) + [01:03:24–01:03:29](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=3804s)
+
+Source: Time to Finish GOW 2  || God Of War 2 #storygame
 
 Caption evidence: “एक्स दबा दिया मैंने धोखे से ... क्या क्लच था यार ... क्या कुत्ता हूं मैं”
 
-Edit note: Start before the button error so the viewer sees its stakes. The long review window includes action not described by captions.
+Edit note: Start before the button error so the viewer sees its stakes. The long review window includes action not described by captions. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 
 ### S02 — God of War 2 end reaction
 
 **Year story / game completion lead** · 2026-09-12 · first-pick
 
-[01:28:10–01:28:28](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=5290s) — Time to Finish GOW 2  || God Of War 2 #storygame
+**Proposed cut: 18 seconds total.** [01:28:10–01:28:28](https://www.youtube.com/watch?v=Xy98FwiPn8g&t=5290s)
+
+Source: Time to Finish GOW 2  || God Of War 2 #storygame
 
 Caption evidence: “गेम खत्म ना ... फाइनली ... दिस इज द एंड”
 
@@ -227,7 +262,9 @@ Edit note: A spoken completion reaction is present. Check the ending screen befo
 
 **Year story / rank-up lead** · 2026-11-13 · first-pick
 
-[00:52:59–00:53:17](https://www.youtube.com/watch?v=hI-3303A-mE&t=3179s) — We are Team SunGlasses Now
+**Proposed cut: 18 seconds total.** [00:52:59–00:53:17](https://www.youtube.com/watch?v=hI-3303A-mE&t=3179s)
+
+Source: We are Team SunGlasses Now
 
 Caption evidence: “अरे गोल्ड थ्री आ गया ... अब बस यहां से गोल्ड टू वापस नहीं जाना”
 
@@ -238,7 +275,9 @@ Edit note: Best rank-milestone lead in the pilot. The spoken claim is clear, but
 
 **Comedy / closing energy** · 2026-11-13 · first-pick
 
-[01:16:23–01:16:44](https://www.youtube.com/watch?v=hI-3303A-mE&t=4583s) — We are Team SunGlasses Now
+**Proposed cut: 21 seconds total.** [01:16:23–01:16:44](https://www.youtube.com/watch?v=hI-3303A-mE&t=4583s)
+
+Source: We are Team SunGlasses Now
 
 Caption evidence: “दो गेम जीत लिया और क्या चाहिए ... जीवन में और कुछ चाहिए क्या ... हमारा गोल्ड थ्री”
 
@@ -249,7 +288,9 @@ Edit note: Nice personality-led button after the rank-up reaction. Two wins are 
 
 **IRL / technical comedy** · 2026-12-13 · first-pick
 
-[00:04:45–00:05:15](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=285s) — Birthday Pe Hostel Mein Doston Ke Saath Pav Bhaji! 🎂 | IRL Live
+**Proposed cut: 30 seconds total.** [00:04:45–00:05:15](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=285s)
+
+Source: Birthday Pe Hostel Mein Doston Ke Saath Pav Bhaji! 🎂 | IRL Live
 
 Caption evidence: “ऐसी तैसी पाव भाजी की, स्ट्रीम ही नहीं चल रही ... मैं तो पाव भाजी खाने आया था”
 
@@ -260,7 +301,9 @@ Edit note: Keep the technical frustration and food-focused reply. Check actual a
 
 **IRL / birthday** · 2026-12-13 · first-pick
 
-[00:48:54–00:49:05](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=2934s) — Birthday Pe Hostel Mein Doston Ke Saath Pav Bhaji! 🎂 | IRL Live
+**Proposed cut: 11 seconds total.** [00:48:54–00:49:05](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=2934s)
+
+Source: Birthday Pe Hostel Mein Doston Ke Saath Pav Bhaji! 🎂 | IRL Live
 
 Caption evidence: “हैप्पी बर्थडे ... बर्थडे बॉय ... धन्यवाद बाबू”
 
@@ -271,11 +314,13 @@ Edit note: A usable greeting and thank-you are in the captions. This does not es
 
 **IRL / banter** · 2026-12-13 · first-pick
 
-[00:50:25–00:50:56](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=3025s) — Birthday Pe Hostel Mein Doston Ke Saath Pav Bhaji! 🎂 | IRL Live
+**Proposed cut: 24 seconds total.** [00:50:26–00:50:42](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=3026s) + [00:50:48–00:50:56](https://www.youtube.com/watch?v=cOoYeZbFGh8&t=3048s)
+
+Source: Birthday Pe Hostel Mein Doston Ke Saath Pav Bhaji! 🎂 | IRL Live
 
 Caption evidence: “पापा ने ... लैपटॉप छोड़ो डेस्कटॉप बना देता हूं ... मालदार पार्टी ... पापा ने काट दिया तेरा अब कुछ नहीं मिलेगा”
 
-Edit note: Keep the announcement, roast and reversal. Treat the promised PC as dialogue, not proof of a purchase or completed setup upgrade.
+Edit note: Keep the announcement, roast and reversal. Treat the promised PC as dialogue, not proof of a purchase or completed setup upgrade. Use only the listed segments, in order, with a combined finished length of at most 30 seconds. Check that dialogue is not cut mid-word. If the complete joke or play cannot fit clearly, reject or replace it instead of extending it.
 
 ## Limits and usage
 

@@ -1,0 +1,20 @@
+# Mishraji's Stream Clips
+
+Clip ideas from [Its Mishraji](https://www.youtube.com/@ItsMishrajihere), organised by YouTube publication date and stream name.
+
+Reports include timestamped playback links, dialogue, suggested cut points and review notes. These are clip suggestions. Video files are not stored here. Most reports are based on automatic Hindi/Hinglish captions, so speaker identities, exact wording and gameplay need checking before editing.
+
+## Streams
+
+| Publication date | Stream and reports | Thumbnail |
+| --- | --- | --- |
+| 2026-12-18 | [I Might Be a Neon Main Now… — Valorant Ranked](streams/2026-12-18_i-might-be-a-neon-main-now_yBuN_l1J5H8/README.md) | [![Neon stream thumbnail](https://i.ytimg.com/vi/yBuN_l1J5H8/maxresdefault.jpg)](https://www.youtube.com/watch?v=yBuN_l1J5H8) |
+| 2026-12-17 | [Only clove can save me — Valorant Ranked](streams/2026-12-17_only-clove-can-save-me_TNEcNld_HFw/README.md) | [![Clove stream thumbnail](https://i.ytimg.com/vi/TNEcNld_HFw/maxresdefault.jpg)](https://www.youtube.com/watch?v=TNEcNld_HFw) |
+
+## Daily updates
+
+The device-only Codex automation is scheduled for 4 AM IST. It checks for new public videos and completed stream replays, retries when captions are unavailable, and produces reports using the creator's [clip preferences](CLIP_PREFERENCES.md). This repository stores its results. It does not run the automation through GitHub Actions.
+
+The computer must be awake, online, with Codex running for local scheduled work. New reports are added after processing. Previously reported videos should not be reanalysed merely to republish them. Existing user files must be preserved.
+
+Dates above are YouTube's upload dates and may differ from local broadcast dates. Thumbnails are displayed from YouTube's image URLs.

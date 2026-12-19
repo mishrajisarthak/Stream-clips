@@ -4,6 +4,8 @@
 
 This is an editorial timing plan, not a rendered or validated seven-minute video. Each time budget includes chosen dialogue, selected action, trims and brief transitions. Do not pad weak material to hit the schedule. The gameplay section is explicitly conditional on visual checks.
 
+**Every individual finished clip must be 30 seconds or shorter, including any combined setup and later callback.** Chapter budgets of 55 or 60 seconds below contain multiple distinct clips, not one long clip. Usually trim below the limit when the joke lands sooner. The clip bank now lists precise proposed segments and their summed durations. Add no extra footage that takes a clip above 30 seconds.
+
 | Rewind position | Target length | Material and purpose |
 | --- | --- | --- |
 | 00:00–00:25 | 25 sec | Cold open with selected C10 threats and sword-loss reaction; brief 2026 title. Keep the reversal understandable. |

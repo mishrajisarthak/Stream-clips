@@ -8,6 +8,7 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2026-12-19 | [10kVotes — Main Takla Ho Jaunga, Valorant Live](streams/2026-12-19_10k-votes-main-takla-ho-jaunga_f358FZeAG_E/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/f358FZeAG_E/maxresdefault.jpg)](https://www.youtube.com/watch?v=f358FZeAG_E) |
 | 2026-12-18 | [I Might Be a Neon Main Now… — Valorant Ranked](streams/2026-12-18_i-might-be-a-neon-main-now_yBuN_l1J5H8/README.md) | [![Neon stream thumbnail](https://i.ytimg.com/vi/yBuN_l1J5H8/maxresdefault.jpg)](https://www.youtube.com/watch?v=yBuN_l1J5H8) |
 | 2026-12-17 | [Only clove can save me — Valorant Ranked](streams/2026-12-17_only-clove-can-save-me_TNEcNld_HFw/README.md) | [![Clove stream thumbnail](https://i.ytimg.com/vi/TNEcNld_HFw/maxresdefault.jpg)](https://www.youtube.com/watch?v=TNEcNld_HFw) |
 

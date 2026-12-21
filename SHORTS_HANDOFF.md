@@ -1,29 +1,35 @@
-# Clip-report handoff for the Shorts editor
+# Handoff to the Shorts editing agent
 
-Each new stream/video report includes context for an editor, plus a sibling `clips.json` file. A clip entry is a candidate and edit brief, not an already-rendered Short.
+Read [CLIP_PREFERENCES.md](CLIP_PREFERENCES.md) and the creator's [editorial feedback](EDITORIAL_WORKFLOW.md) before using a new clip. Preserve the original scene's cause and consequence. A report is an editing brief, not proof that the footage was verified or a video was rendered.
 
-## What each entry contains
+## New report contract
 
-- Original source title, YouTube URL, publication date and thumbnail.
-- A stable clip ID and plain-language context explaining the conversation or scene.
-- The setup, proposed payoff and why the moment could be funny.
-- Source-time segments in seconds and HH:MM:SS, with direct playback links. Separated excerpts are listed in playback order.
-- The combined proposed duration and the 30-second maximum finished duration.
-- Supporting automatic-caption dialogue, uncertain speakers and verification status.
-- Editing notes explaining what to preserve, what can be removed and which connections need checking.
+Use [templates/clip-report.md](templates/clip-report.md) for Markdown. Each entry includes hook, setup, buildup, payoff, ending, source-absolute cut segments and purposes, calculated durations, exact opening/closing dialogue when known, exclusions and verification notes. The accompanying `clips.json` uses root `stream_id` and `clips` fields. Every clip supplies `id`, `title`, `priority`, `verification`, `segments`, `total_duration`, `opening_dialogue`, `closing_dialogue` and `editor_notes`. Segments contain numeric source-absolute `start`, `end` and `purpose`.
 
-## Turn a candidate into a Short
+JSON priority values are `high`, `medium`, `low`. Verification values are `verified`, `partially_verified`, `unverified`, corresponding to the human-readable labels Verified, Partially verified, Unverified. This is an explicit naming convention for the new format. Older reports may use the legacy `source_segments` handoff format; do not treat them as already migrated.
 
-Inspect the actual source sections before cutting. Resolve unclear words and speaker identities. Keep the setup and payoff understandable, including silent gameplay when it supplies the action or consequence. Do not trim meaningful action solely because the transcript is silent.
+The [creator-approved account-controls timing reference](references/TNEcNld_HFw_account-controls.clips.json) demonstrates the new numeric segment format. Its combined duration is 16.8 seconds. The creator approved those cut points; its opening/closing dialogue is deliberately left empty because independent exact speech verification is unavailable.
 
-For separated setup/callback excerpts, check that they refer to the same subject. Preserve genuine chronology or make a time jump clear. Never join unrelated lines to manufacture a failure, kill, relationship or outcome. A teammate's play must not be labelled as the creator's.
+## Before extraction
 
-Every finished Short is at most 30 seconds, including combined sections, added pauses and transition footage. The proposed segment lengths are starting points. Adjust exact speech boundaries within the cap. If the complete joke cannot fit clearly, reject or replace it rather than exceed the cap. A continuous review window may be longer, but it is not a finished cut.
+Check the report's verification notes. When **GAMEPLAY VERIFICATION REQUIRED** appears, treat its intervals as narrow review windows until the required action is inspected. Never present an approximate subtitle boundary as a verified frame boundary. Resolve uncertain words and speakers from actual audio/footage. Do not identify a chat message as a teammate's spoken line without evidence.
 
-Verify dialogue against audio before producing final subtitles. Retiming subtitles must follow the actual assembled cut. Do not present automatic scream/laughter labels as sounds that have already been heard. Preserve the visible game action, HUD or reactions needed to understand the joke when reframing for a Short.
+Preserve the approach, encounter, attempt, outcome and useful reaction when they explain the joke. Do not delete silent gameplay because the transcript is blank. Verify the HUD, kill feed, scoreboard and spectator identity where necessary. Do not assign a teammate's play to the creator.
 
-Use the creator's approved references and `CLIP_PREFERENCES.md` for taste. Delivery requires an actual playable video and review of its timing/audio/framing. Report drafts, missing source access and unverified material honestly. These reports do not authorise publishing videos to social platforms.
+Check at least 60 seconds before/after each lead and earlier/later relevant rounds when connected context is missing. Follow recurring names, requests and promises through the match. Combine genuine setup/callback sections into one story, while making time jumps clear. Never join unrelated dialogue to fabricate an outcome.
 
-## Status of current archive
+## Cutting and delivery
 
-New reports from this update onward carry the structured handoff. Older reports may only contain prose evidence and edit notes. No claim is made that every historical report has been backfilled. Full transcripts, videos, credentials and local monitoring state are kept out of this repository.
+Every finished Short must be at most 30 seconds, including combined sections, transitions and added pauses. Prefer the shortest complete joke. Reject or replace a candidate that cannot fit without losing its cause or payoff. Stop at the strongest natural ending; do not start an unrelated healing/chat/spectator exchange afterward.
+
+Verify words against audio before producing final subtitles, and retime them to the actual assembled cut. Preserve essential gameplay and reactions when reframing. Use the account-controls reference for clean conversational escalation. Do not assume every candidate needs music, effects, an introduction or a lengthy reaction.
+
+Run the numeric validator on the new format:
+
+```powershell
+python tools/validate_clips.py path/to/clips.json --source-duration 16268
+```
+
+The number after `--source-duration` is an example; use the actual source runtime. Validate the rendered video separately, including real duration, complete words, joins, action visibility and audible dialogue. Passing JSON validation does not verify the joke or footage.
+
+Deliver an actual playable video only after rendering and checking it. Clearly distinguish an unverified candidate, rough cut and finished Short. Do not publish videos to social platforms without the creator's explicit authorisation. Keep full source videos, transcripts, private paths and credentials out of this public report repository.

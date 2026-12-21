@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source": {
+    "video_id": "fwe9C3Sj4Pk",
+    "title": "I Thought I Was a Neon Main… Until This Happened!",
+    "publication_date": "20261220",
+    "url": "https://www.youtube.com/watch?v=fwe9C3Sj4Pk",
+    "thumbnail": "https://i.ytimg.com/vi/fwe9C3Sj4Pk/maxresdefault.jpg"
+  },
+  "clips": [
+    {
+      "id": "NEON-C01",
+      "title": "Who can stop my ace? Opponents’ aim",
+      "context": "The speaker boasts that they will get an ace and asks who can stop them. A short response supplies the obvious obstacle: the opponents’ aim. The captions then label a scream, which has not been heard or verified.",
+      "setup": "Keep the boast and who-can-stop-me question.",
+      "payoff": "Keep saamne-walon-ka-aim and the genuine reaction if confirmed.",
+      "why": "A grand challenge receives a blunt, practical comeback.",
+      "evidence": [
+        "आज अब ऐस करूंगा मैं",
+        "कौन है ... जो मुझे ऐस करने से रोक सकता है?",
+        "सामने वालों का ऐम"
+      ],
+      "edit": "Keep the question and response together. Confirm any audible reaction. Do not imply a death, ace or missed shot unless the footage shows it.",
+      "check": [
+        "Confirm who says the question and comeback.",
+        "Listen to the reaction instead of trusting the automatic scream label."
+      ],
+      "source_segments": [
+        {
+          "start": "00:01:23",
+          "end": "00:01:34",
+          "start_seconds": 83,
+          "end_seconds": 94,
+          "playback_url": "https://www.youtube.com/watch?v=fwe9C3Sj4Pk&t=83s"
+        }
+      ],
+      "proposed_duration_seconds": 11,
+      "max_finished_duration_seconds": 30,
+      "speaker_identity": "Unverified; may include a teammate or a viewer message read aloud.",
+      "verification_status": "Caption-based candidate; audio and gameplay unverified.",
+      "render_status": "Not rendered; editor handoff only."
+    },
+    {
+      "id": "NEON-C02",
+      "title": "The internet excuse gets rejected",
+      "context": "The speaker questions their own performance. Someone offers internet trouble as an explanation, but the response insists that the internet, ping and packet loss are all fine. The offered excuse collapses.",
+      "setup": "Keep the performance question and internet suggestion.",
+      "payoff": "Keep the detailed rebuttal that the connection is working well.",
+      "why": "An easy excuse is offered, then the person it would help rules it out.",
+      "evidence": [
+        "आपका इंटरनेट दिक्कत दे रहा है",
+        "इंटरनेट तो नहीं दिक्कत दे रहा मेरा",
+        "पिंग भी सही ... पैकेट लॉस भी नहीं ... 20 की पिंग"
+      ],
+      "edit": "Keep the exchange continuous. The unclear word after crazy must be checked before captions are finalised. Connection statistics are dialogue, not verified telemetry.",
+      "check": [
+        "Determine if the internet reply is spoken by a teammate or read from chat.",
+        "Transcribe the unclear word from audio."
+      ],
+      "source_segments": [
+        {
+          "start": "00:06:59",
+          "end": "00:07:19",
+          "start_seconds": 419,
+          "end_seconds": 439,
+          "playback_url": "https://www.youtube.com/watch?v=fwe9C3Sj4Pk&t=419s"
+        }
+      ],
+      "proposed_duration_seconds": 20,
+      "max_finished_duration_seconds": 30,
+      "speaker_identity": "Unverified; may include a teammate or a viewer message read aloud.",
+      "verification_status": "Caption-based candidate; audio and gameplay unverified.",
+      "render_status": "Not rendered; editor handoff only."
+    },
+    {
+      "id": "NEON-C03",
+      "title": "Neon confidence to hoping for one kill",
+      "context": "Earlier in this edited upload, the speaker enthusiastically says they will keep playing Neon. Later their expectations have fallen to hoping for a single kill. This is a contrast between two source moments, not a proven single-round sequence.",
+      "setup": "Keep the enthusiastic Neon declaration.",
+      "payoff": "Jump to mera ek kill ho jaaye / wahi bahut badi baat hai.",
+      "why": "The expectation shrinks from becoming a main to getting one kill.",
+      "evidence": [
+        "अब तो ... नियन खेलूंगा ... मज़ा आ रहा है",
+        "मेरा एक किल हो जाए",
+        "वही बहुत बड़ी बात है ... एट दिस पॉइंट"
+      ],
+      "edit": "Use an obvious time-jump edit. Do not imply both lines happened during one continuous fight. Include scoreboard claims only if checked on video.",
+      "check": [
+        "Verify the footage around both sections and their temporal relationship.",
+        "Do not attribute a zero-kill scoreboard from dialogue alone."
+      ],
+      "source_segments": [
+        {
+          "start": "00:03:18",
+          "end": "00:03:23",
+          "start_seconds": 198,
+          "end_seconds": 203,
+          "playback_url": "https://www.youtube.com/watch?v=fwe9C3Sj4Pk&t=198s"
+        },
+        {
+          "start": "00:06:02",
+          "end": "00:06:14",
+          "start_seconds": 362,
+          "end_seconds": 374,
+          "playback_url": "https://www.youtube.com/watch?v=fwe9C3Sj4Pk&t=362s"
+        }
+      ],
+      "proposed_duration_seconds": 17,
+      "max_finished_duration_seconds": 30,
+      "speaker_identity": "Unverified; may include a teammate or a viewer message read aloud.",
+      "verification_status": "Caption-based candidate; audio and gameplay unverified.",
+      "render_status": "Not rendered; editor handoff only."
+    }
+  ]
+}

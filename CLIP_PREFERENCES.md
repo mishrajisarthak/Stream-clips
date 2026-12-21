@@ -14,3 +14,7 @@ Avoid filling a fixed quota with weak jokes, routine kills or isolated remarks. 
 ## Clip duration
 
 Every finished clip must be at most 30 seconds. Separated setup and callback excerpts share the same total cap. Show the proposed cut segments and their combined duration. Longer review windows may be used to find context, but must not be presented as finished cuts. If a complete joke or play cannot fit clearly, reject or replace it. The 2026 rewind chapter lengths can span multiple clips; each individual clip remains capped at 30 seconds.
+
+## Shorts editor context
+
+For every new clip, explain the scene or conversation, the setup, buildup and payoff, why it works, and what the editor should preserve. Include exact source-time segments, their combined proposed duration, speaker identities when verified, supporting dialogue and remaining uncertainties. Add a sibling clips.json so another Codex agent can read the source and story notes directly. Keep automatic-caption evidence separate from verified audio/gameplay. Explain separated callbacks and time jumps. The finished Short stays at most 30 seconds. See SHORTS_HANDOFF.md. A report or JSON brief is not a rendered video.

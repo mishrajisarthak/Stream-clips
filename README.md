@@ -29,3 +29,9 @@ Dates above are YouTube's upload dates and may differ from local broadcast dates
 ## Shorts editor handoff
 
 New clip reports include per-clip context, setup/payoff, speaker uncertainties and editing instructions. Each new stream folder also has a machine-readable `clips.json` with exact source segments and combined durations. Start with [SHORTS_HANDOFF.md](SHORTS_HANDOFF.md). Reports are editing briefs; they are not rendered Shorts.
+
+## Editorial workflow
+
+Future analyses follow the creator's [editorial workflow](EDITORIAL_WORKFLOW.md), updated [clip preferences](CLIP_PREFERENCES.md), [Markdown report template](templates/clip-report.md) and [Shorts handoff](SHORTS_HANDOFF.md). New `clips.json` files use root `stream_id` and numeric source-absolute `segments`; older handoffs remain in their legacy format unless explicitly revised. Gameplay-dependent candidates with missing footage must say **GAMEPLAY VERIFICATION REQUIRED**. Timestamp precision and verification must be stated honestly.
+
+Run [tools/validate_clips.py](tools/validate_clips.py) before publishing new-format JSON. The script checks timing/schema invariants, not the footage or joke. The [creator-approved account-controls reference](references/TNEcNld_HFw_account-controls.clips.json) totals 16.8 seconds. The existing daily 4 AM IST schedule and stream archive paths are preserved.

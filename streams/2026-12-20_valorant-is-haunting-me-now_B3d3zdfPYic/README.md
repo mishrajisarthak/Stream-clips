@@ -34,3 +34,35 @@ I did not connect the one-tap boast at 00:10:08 to the failure remark at 00:12:1
 The subtitle export passed timing-order, positive-duration and tag-removal checks. Proposed clip durations were checked as 11+6=17 and 16 seconds. No audio-capable model, paid API, package installation or video download was used. Exact model-token consumption is not measured by this workflow.
 
 [Back to stream archive](../../README.md)
+
+## Editor handoff
+
+Machine-readable timing and story notes are in [clips.json](clips.json). See [Shorts handoff conventions](../../SHORTS_HANDOFF.md). Source times are measured from the beginning of the original YouTube source, not from the final Short.
+
+### B3-C01 — I love that girl — mock revelation
+
+**Context:** Someone says they love a girl. The response asks which girl they mean. A later sarcastic reaction treats identifying her as a major revelation. The captions do not identify the subject or speakers.
+
+**Setup:** Keep the I-love-that-girl line and the confused question.
+
+**Payoff:** The later she-is-a-girl / I-could-not-tell response is the proposed sarcastic payoff.
+
+**Short edit:** Use the two sections in order. Remove the unrelated intervening chat. First confirm both sections refer to the same subject. If they do not, do not join them into this story.
+
+**Speaker/status:** Unverified; may include a teammate or a viewer message read aloud. Caption-based candidate; audio and gameplay unverified.
+
+**Proposed source duration:** 17 sec combined; maximum finished Short 30 sec.
+
+### B3-C02 — Great gameplay, immediately downgraded
+
+**Context:** A question about pro gameplay leads to a confident promise to show good gameplay. The speaker immediately describes the promised performance as terrible. The joke is spoken self-mockery; it does not need a later death montage.
+
+**Setup:** Keep the opening gameplay question and promise.
+
+**Payoff:** Keep the immediate hagne-wala contradiction and its escalation.
+
+**Short edit:** Stay within this continuous section. End after the escalation lands. Do not add an unrelated failure to pretend the prediction was fulfilled.
+
+**Speaker/status:** Unverified; may include a teammate or a viewer message read aloud. Caption-based candidate; audio and gameplay unverified.
+
+**Proposed source duration:** 16 sec combined; maximum finished Short 30 sec.

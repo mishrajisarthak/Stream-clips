@@ -25,3 +25,7 @@ Dates above are YouTube's upload dates and may differ from local broadcast dates
 ## 2026 rewind
 
 [10-stream subtitle-first pilot](rewind/2026/pilot/README.md) — 23 candidate moments from 24.72 hours of source streams, with a [7-minute draft sequence and 15-minute expansion plan](rewind/2026/pilot/EDIT_PLAN.md). Gameplay, speaker identities and exact cut points still need video verification.
+
+## Shorts editor handoff
+
+New clip reports include per-clip context, setup/payoff, speaker uncertainties and editing instructions. Each new stream folder also has a machine-readable `clips.json` with exact source segments and combined durations. Start with [SHORTS_HANDOFF.md](SHORTS_HANDOFF.md). Reports are editing briefs; they are not rendered Shorts.

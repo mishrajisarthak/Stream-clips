@@ -42,3 +42,49 @@ Why it fits: a compact contrast between enthusiasm and lowered expectations. Thi
 The cleaned subtitle export passed timing-order, positive-duration and tag-removal checks. Proposed durations are 11, 20 and 5+12=17 seconds. Speaker identities, action outcomes and subtitle accuracy still need video/audio review. No video download, audio-capable model, paid API or dependency installation was used.
 
 [Back to stream archive](../../README.md)
+
+## Editor handoff
+
+Machine-readable timing and story notes are in [clips.json](clips.json). See [Shorts handoff conventions](../../SHORTS_HANDOFF.md). Source times are measured from the beginning of the original YouTube source, not from the final Short.
+
+### NEON-C01 — Who can stop my ace? Opponents’ aim
+
+**Context:** The speaker boasts that they will get an ace and asks who can stop them. A short response supplies the obvious obstacle: the opponents’ aim. The captions then label a scream, which has not been heard or verified.
+
+**Setup:** Keep the boast and who-can-stop-me question.
+
+**Payoff:** Keep saamne-walon-ka-aim and the genuine reaction if confirmed.
+
+**Short edit:** Keep the question and response together. Confirm any audible reaction. Do not imply a death, ace or missed shot unless the footage shows it.
+
+**Speaker/status:** Unverified; may include a teammate or a viewer message read aloud. Caption-based candidate; audio and gameplay unverified.
+
+**Proposed source duration:** 11 sec combined; maximum finished Short 30 sec.
+
+### NEON-C02 — The internet excuse gets rejected
+
+**Context:** The speaker questions their own performance. Someone offers internet trouble as an explanation, but the response insists that the internet, ping and packet loss are all fine. The offered excuse collapses.
+
+**Setup:** Keep the performance question and internet suggestion.
+
+**Payoff:** Keep the detailed rebuttal that the connection is working well.
+
+**Short edit:** Keep the exchange continuous. The unclear word after crazy must be checked before captions are finalised. Connection statistics are dialogue, not verified telemetry.
+
+**Speaker/status:** Unverified; may include a teammate or a viewer message read aloud. Caption-based candidate; audio and gameplay unverified.
+
+**Proposed source duration:** 20 sec combined; maximum finished Short 30 sec.
+
+### NEON-C03 — Neon confidence to hoping for one kill
+
+**Context:** Earlier in this edited upload, the speaker enthusiastically says they will keep playing Neon. Later their expectations have fallen to hoping for a single kill. This is a contrast between two source moments, not a proven single-round sequence.
+
+**Setup:** Keep the enthusiastic Neon declaration.
+
+**Payoff:** Jump to mera ek kill ho jaaye / wahi bahut badi baat hai.
+
+**Short edit:** Use an obvious time-jump edit. Do not imply both lines happened during one continuous fight. Include scoreboard claims only if checked on video.
+
+**Speaker/status:** Unverified; may include a teammate or a viewer message read aloud. Caption-based candidate; audio and gameplay unverified.
+
+**Proposed source duration:** 17 sec combined; maximum finished Short 30 sec.

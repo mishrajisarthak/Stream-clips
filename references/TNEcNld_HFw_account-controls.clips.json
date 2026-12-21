@@ -1,0 +1,19 @@
+{
+  "stream_id": "TNEcNld_HFw",
+  "clips": [
+    {
+      "id": "account-controls-reference",
+      "title": "Creator-approved account-controls timing benchmark",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {"start": 344.5, "end": 350.0, "purpose": "confident_statement_and_sarcastic_comeback"},
+        {"start": 360.2, "end": 371.5, "purpose": "escalation_and_final_punchline"}
+      ],
+      "total_duration": 16.8,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Timing reference supplied and approved by the creator. Source-absolute cut points are 00:05:44.500–00:05:50.000 and 00:06:00.200–00:06:11.500. This agent has not independently verified the audio or exact first/last spoken words. Empty dialogue fields mean unavailable, not silence. Preserve the confident statement, sarcastic comeback, escalation and final punchline; exclude aftermath."
+    }
+  ]
+}

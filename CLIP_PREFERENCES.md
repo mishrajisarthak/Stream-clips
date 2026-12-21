@@ -6,6 +6,14 @@ Find Instagram Reel-worthy Hindi/Hinglish Valorant moments with a complete, unde
 
 The creator's detailed editorial feedback is preserved in [EDITORIAL_WORKFLOW.md](EDITORIAL_WORKFLOW.md). Apply it to future analyses. The original account-controls cut below is the benchmark for conversational comedy. Later feedback supersedes older coarse time ranges and earlier approval when it identifies missing context.
 
+## Approved reference style: notbruce16
+
+The creator confirmed that the supplied Inspiration videos are by notbruce16 and approved this storytelling approach for future clip selection and storage. Prioritise one understandable situation: setup or confident claim → actual gameplay or conversation → payoff → brief useful immediate reaction. For teammate banter, retain the initiating line and the reply, escalation or callback that makes it funny. A reaction is optional when the punchline already provides the strongest ending.
+
+Keep the attempt and outcome visible when they explain a reversal; do not reduce the story to a boast followed by death. Use a short, specific, curiosity-provoking title grounded in the actual moment. Suggested reaction emphasis, reframing or captions should serve the joke and the creator's own identity; the reference avatar or effects are not requirements.
+
+When storing each candidate, explain who is involved (or mark uncertain), what was expected, what actually happened, why it is funny and where the story ends. Put the context in the existing Markdown story/why-it-works fields and JSON `editor_notes`; keep segment purposes explicit. Include any essential earlier setup or later callback, exclusions, and narrowly scoped verification needs so the editing agent can work without rediscovering the joke. Preserve source links, thumbnails and the existing date/title/video-ID folders. This reference style does not relax the combined 30-second limit or evidence requirements, and applies prospectively.
+
 ## Find the complete story
 
 For every promising moment, search at least 60 seconds before and after it. Expand into earlier/later rounds and search the entire relevant match for recurring names, jokes, requests, promises and callbacks. Identify the actual beginning, triggering gameplay event and strongest ending. Merge connected moments into one Short when appropriate. Never manufacture a connection between unrelated events.

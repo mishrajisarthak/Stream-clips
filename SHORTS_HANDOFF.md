@@ -10,6 +10,12 @@ JSON priority values are `high`, `medium`, `low`. Verification values are `verif
 
 The [creator-approved account-controls timing reference](references/TNEcNld_HFw_account-controls.clips.json) demonstrates the new numeric segment format. Its combined duration is 16.8 seconds. The creator approved those cut points; its opening/closing dialogue is deliberately left empty because independent exact speech verification is unavailable.
 
+## Approved storytelling reference
+
+The creator's Inspiration videos are by notbruce16. Use their approved structure: one clear situation → setup/expectation → actual gameplay or conversational exchange → payoff → useful immediate reaction. Preserve both sides of teammate banter and any essential callback. Fit the complete story within 30 seconds combined; end at the punchline when a reaction adds nothing.
+
+Read each clip's Markdown context and JSON `editor_notes` for participants, expectation versus outcome, why the joke works, essential setup/callbacks, exclusions and verification gaps. Keep titles specific to the real moment. Use reaction emphasis or reframing only when useful, preserve the creator's own identity and do not assume the reference avatar or effects are required. Verify the source before final subtitles and cuts; reference styling cannot substitute for gameplay or audio evidence.
+
 ## Before extraction
 
 Check the report's verification notes. When **GAMEPLAY VERIFICATION REQUIRED** appears, treat its intervals as narrow review windows until the required action is inspected. Never present an approximate subtitle boundary as a verified frame boundary. Resolve uncertain words and speakers from actual audio/footage. Do not identify a chat message as a teammate's spoken line without evidence.

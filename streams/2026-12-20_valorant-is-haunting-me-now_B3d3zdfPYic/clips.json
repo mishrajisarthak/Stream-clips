@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "source": {
+    "video_id": "B3d3zdfPYic",
+    "title": "Valorant is haunting me now  | Valorant Ranked",
+    "publication_date": "20261220",
+    "url": "https://www.youtube.com/watch?v=B3d3zdfPYic",
+    "thumbnail": "https://i.ytimg.com/vi/B3d3zdfPYic/maxresdefault.jpg"
+  },
+  "clips": [
+    {
+      "id": "B3-C01",
+      "title": "I love that girl — mock revelation",
+      "context": "Someone says they love a girl. The response asks which girl they mean. A later sarcastic reaction treats identifying her as a major revelation. The captions do not identify the subject or speakers.",
+      "setup": "Keep the I-love-that-girl line and the confused question.",
+      "payoff": "The later she-is-a-girl / I-could-not-tell response is the proposed sarcastic payoff.",
+      "why": "An ordinary remark turns into exaggerated confusion and a mock discovery.",
+      "evidence": [
+        "बाबा आई लव दैट गर्ल",
+        "विच गर्ल यू लव लड़की कहां देख ली आपने जनाब?",
+        "शी इज अ गर्ल ... देखकर पता चला ही नहीं मुझे"
+      ],
+      "edit": "Use the two sections in order. Remove the unrelated intervening chat. First confirm both sections refer to the same subject. If they do not, do not join them into this story.",
+      "check": [
+        "Determine whether the reply comes from a teammate or a viewer message being read aloud.",
+        "Identify the referenced subject from the actual footage without guessing a real person’s identity.",
+        "Check subject continuity across the separated excerpts."
+      ],
+      "source_segments": [
+        {
+          "start": "00:23:17",
+          "end": "00:23:28",
+          "start_seconds": 1397,
+          "end_seconds": 1408,
+          "playback_url": "https://www.youtube.com/watch?v=B3d3zdfPYic&t=1397s"
+        },
+        {
+          "start": "00:24:25",
+          "end": "00:24:31",
+          "start_seconds": 1465,
+          "end_seconds": 1471,
+          "playback_url": "https://www.youtube.com/watch?v=B3d3zdfPYic&t=1465s"
+        }
+      ],
+      "proposed_duration_seconds": 17,
+      "max_finished_duration_seconds": 30,
+      "speaker_identity": "Unverified; may include a teammate or a viewer message read aloud.",
+      "verification_status": "Caption-based candidate; audio and gameplay unverified.",
+      "render_status": "Not rendered; editor handoff only."
+    },
+    {
+      "id": "B3-C02",
+      "title": "Great gameplay, immediately downgraded",
+      "context": "A question about pro gameplay leads to a confident promise to show good gameplay. The speaker immediately describes the promised performance as terrible. The joke is spoken self-mockery; it does not need a later death montage.",
+      "setup": "Keep the opening gameplay question and promise.",
+      "payoff": "Keep the immediate hagne-wala contradiction and its escalation.",
+      "why": "The promise undermines itself before any demonstration.",
+      "evidence": [
+        "बहुत बढ़िया गेमप्ले दिखा दूंगा आपको",
+        "एकदम कतई हगने वाला",
+        "ऐसा हगूंगा ... आपने सोचा नहीं होगा"
+      ],
+      "edit": "Stay within this continuous section. End after the escalation lands. Do not add an unrelated failure to pretend the prediction was fulfilled.",
+      "check": [
+        "Confirm who asks the opening question.",
+        "Verify exact dialogue and preserve the promise-to-contradiction timing."
+      ],
+      "source_segments": [
+        {
+          "start": "00:48:02",
+          "end": "00:48:18",
+          "start_seconds": 2882,
+          "end_seconds": 2898,
+          "playback_url": "https://www.youtube.com/watch?v=B3d3zdfPYic&t=2882s"
+        }
+      ],
+      "proposed_duration_seconds": 16,
+      "max_finished_duration_seconds": 30,
+      "speaker_identity": "Unverified; may include a teammate or a viewer message read aloud.",
+      "verification_status": "Caption-based candidate; audio and gameplay unverified.",
+      "render_status": "Not rendered; editor handoff only."
+    }
+  ]
+}

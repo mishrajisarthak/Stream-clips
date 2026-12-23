@@ -1,0 +1,54 @@
+{
+  "stream_id": "2ispvyUIgsQ",
+  "clips": [
+    {
+      "id": "2ispvyUIgsQ-nautanki-to-cutie",
+      "title": "Nautankibaaz se cutie tak",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 4228,
+          "end": 4232,
+          "purpose": "REVIEW WINDOW: original nautankibaaz remark; preserve the actual accusation context and trim the unrelated exclamation."
+        },
+        {
+          "start": 4257,
+          "end": 4270,
+          "purpose": "REVIEW WINDOW: apparent complaint, denial and cutie response; trim before the exam conversation starts."
+        }
+      ],
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY; not extract-ready exact cuts. Hindi automatic captions were read; audio, speakers, chat and footage were not independently verified. Opening/closing dialogue strings are empty because exact words were not audio-verified. Keep original order and make time jumps apparent. All sections and any added time must fit within 30 seconds. Suggested order: original remark at 01:10:28, apparent complaint at 01:10:57, denial and affectionate cutie response through about 01:11:09. This is chat/conversation banter, not confirmed teammate speech. The original remark may concern an on-screen character rather than the viewer: confirm what it refers to and whether the complaint is a chat message being read aloud. Do not imply a proven original target. If the complaint does not refer to this remark, reject this proposed connection. The expectation is ownership of the remark; the comic reversal is immediate denial and flattery. End after the last useful cutie line; exclude refuelling, unrelated exclamations and the exam discussion beginning around 01:11:09.36. The first remark begins around 01:10:28 in the raw VTT, not 01:10:32 where a repeated caption appears. Context checked 01:09:28–01:12:10; relevant words searched throughout the 85-minute source. No gameplay outcome is needed or claimed; verify the visual referent before editing.",
+      "total_duration": 17.0
+    },
+    {
+      "id": "2ispvyUIgsQ-miss-you-identity-reveal",
+      "title": "Miss you, par pehchana nahi",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 387,
+          "end": 394,
+          "purpose": "REVIEW WINDOW: miss-you greeting and first-time-in-chat response."
+        },
+        {
+          "start": 413,
+          "end": 419,
+          "purpose": "REVIEW WINDOW: ask whether the viewer used a different name; remove the repeated caption/any unnecessary repetition."
+        },
+        {
+          "start": 431,
+          "end": 443,
+          "purpose": "REVIEW WINDOW: apparent reminder, Moongfali identity reveal and recognition; stop before settings guidance resumes."
+        }
+      ],
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY; not extract-ready exact cuts. Hindi automatic captions were read; audio, speakers, chat and footage were not independently verified. Opening/closing dialogue strings are empty because exact words were not audio-verified. Keep original order and make time jumps apparent. All sections and any added time must fit within 30 seconds. The captions present a miss-you greeting associated with Trending Clips, then the creator saying he is seeing that person for the first time. A different-name question is followed by an apparent reminder and the Moongfali reveal, then recognition. Confirm on-screen chat and voices establish that these sections concern the same viewer. If not, reject the multi-section connection. Do not label viewer text read aloud as a teammate speaking; all speaker identities remain unverified. The joke is warm familiarity versus failure to recognise the name, resolved by an alias reveal. Keep the different-name question as the bridge; show a clear skip over settings chatter rather than fabricating uninterrupted dialogue. End on yaad aa gaya around 00:07:21.7; the review window includes a little extra footage for finding the boundary, but settings speech resumes around 00:07:22.1 and must be removed. Exclude password/account discussion, unrelated insults, frame-rate help and later friend-list/romantic banter. Context checked 00:05:27–00:08:23; searched Moongfali/Trending/miss-you/first-time/recognition across the full source, including later mentions at roughly 00:09–00:10. No gameplay outcome is needed or claimed.",
+      "total_duration": 25.0
+    }
+  ]
+}

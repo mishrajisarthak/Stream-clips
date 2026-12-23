@@ -8,6 +8,7 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2026-12-22 | [Am I the real whiff king? — 2 unverified conversation candidates](streams/2026-12-22_am-i-the-real-whiff-king_2ispvyUIgsQ/README.md) | [![2ispvyUIgsQ thumbnail](https://i.ytimg.com/vi/2ispvyUIgsQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=2ispvyUIgsQ) |
 | 2026-12-20 | [Valorant is haunting me now — Ranked](streams/2026-12-20_valorant-is-haunting-me-now_B3d3zdfPYic/README.md) | [![B3d3zdfPYic thumbnail](https://i.ytimg.com/vi/B3d3zdfPYic/maxresdefault.jpg)](https://www.youtube.com/watch?v=B3d3zdfPYic) |
 | 2026-12-20 | [I Thought I Was a Neon Main… Until This Happened!](streams/2026-12-20_i-thought-i-was-a-neon-main_fwe9C3Sj4Pk/README.md) | [![fwe9C3Sj4Pk thumbnail](https://i.ytimg.com/vi/fwe9C3Sj4Pk/maxresdefault.jpg)](https://www.youtube.com/watch?v=fwe9C3Sj4Pk) |
 | 2026-12-19 | [10kVotes — Main Takla Ho Jaunga, Valorant Live](streams/2026-12-19_10k-votes-main-takla-ho-jaunga_f358FZeAG_E/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/f358FZeAG_E/maxresdefault.jpg)](https://www.youtube.com/watch?v=f358FZeAG_E) |

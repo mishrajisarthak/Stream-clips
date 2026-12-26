@@ -1,0 +1,61 @@
+{
+  "stream_id": "BGbrfvVtUF0",
+  "clips": [
+    {
+      "id": "BGbrfvVtUF0-wifi-phone",
+      "title": "Wi-Fi ko gaali, speed test phone par",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 1464,
+          "end": 1489,
+          "purpose": "REVIEW WINDOW: Wi-Fi complaint/intention to confront the provider, surprise at download speed, then phone realisation."
+        }
+      ],
+      "total_duration": 25.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. The captioned creator says he will complain to the Wi-Fi provider and ask for better upload speed. He then sounds impressed by the download speed and says 140. The captions immediately add that he is on his phone and had forgotten. Why it works: Anger at the internet abruptly turns into a mistaken-device realisation. Ending: End after the phone/forgotten line, before the friend-request exchange. Likely creator monologue; no independent speaker/audio/device verification. Keep complaint → excitement → phone realisation as one continuous scene. Treat 140 and device/network identity as spoken claims, not verified network measurements. The captions alone do not prove which connection the phone used. A new viewer needs the original Wi-Fi complaint; do not start at the speed number. This is a separate complete joke from the subsequent cable exchange, not a missing part of it. Exclude: Friend requests from about 00:24:51, account identifiers and later technical troubleshooting. Context checks: Read 00:23:24–00:27:06, covering at least 60 seconds before/after this lead. Searched phone, download speed, 140 and speed-test references across the whole source. Checked the later speed discussion at 01:00:38–01:02:38; it is technical chat, not a needed punchline. Combined source-window sum 25 seconds; rendered duration must be checked and remain <=30 seconds."
+    },
+    {
+      "id": "BGbrfvVtUF0-cable-daylight",
+      "title": "Chupke se? Din dahaade lagaunga",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 1539,
+          "end": 1542,
+          "purpose": "REVIEW WINDOW: Establish that the connection belongs to the hostel."
+        },
+        {
+          "start": 1546,
+          "end": 1566,
+          "purpose": "REVIEW WINDOW: Router location, suggestion to connect an Ethernet cable secretly, then the confident daylight comeback."
+        }
+      ],
+      "total_duration": 23.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. The creator explains he is using hostel Wi-Fi; the router is just outside the room. Another captioned voice suggests quietly connecting an Ethernet cable. The reply says he will do it in broad daylight and is not afraid. Why it works: A cautious practical suggestion gets a needlessly fearless reply. Ending: End after the brief defiant reply, before the other person begins their own PG/network story. Creator/other participant roles are inferred from captions; names and whether the second voice is a teammate or a read chat message are unverified. Preserve the word secretly and the contrasting daylight reply. Keep the hostel/router context so the joke is understandable. The first scene gap only removes a repeated complaint; make the skip clear. Do not portray this as a tutorial or claim anyone actually connected a cable. The earlier phone/speed-test moment has its own resolved punchline and is unnecessary here. Exclude: PG story and networking advice after about 00:26:06; subsequent English troubleshooting; the previous speed-test joke. Context checks: Read 00:23:24–00:27:06, including more than 60 seconds before and after these sections. Searched cable, secretly and daylight terms through the complete source. Later Ethernet explanations continue after 00:26:06 and add no required comedy setup. Combined source-window sum 23 seconds; rendered duration must be checked and remain <=30 seconds."
+    },
+    {
+      "id": "BGbrfvVtUF0-let-me-ace",
+      "title": "Let me ace… phir self-roast",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 4721,
+          "end": 4749,
+          "purpose": "REVIEW WINDOW: Ace request, all intervening meaningful anticipation/attempt and callouts, then immediate self-roast."
+        }
+      ],
+      "total_duration": 28.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. The captions say he wants the ace and ask others to let him have it. Retain the actual intervening encounter/attempt, including meaningful silence. Callouts occur between the request and reaction. The captions ask how he could mess up after such good shots. Why it works: A plea to finish an ace is followed by a frustrated self-roast. Ending: End after the first useful self-roast, before the extended comparison and shield discussion. GAMEPLAY VERIFICATION REQUIRED. A narrow silent review extraction attempted on the previous run failed with HTTP 403; no footage was obtained or inspected. These captions do not establish an ace attempt, four earlier kills, a missed shot, a death, or whose camera is shown. Inspect HUD/kill feed, player identity, the encounter and actual outcome in this 28-second review window. If the essential attempt begins earlier or the complete story cannot fit 30 seconds, reject or replace the candidate. Never jump from the ace request directly to the reaction or reuse this title to imply a verified failure. Exclude: Long explanations, later good-shot repetition, comparisons and shield requests after about 01:19:09. Context checks: Read 01:17:30–01:20:20, exceeding 60 seconds before and after the proposed section. Searched ace request, let-me and good-shots phrases across the entire source; the later self-roast at 01:19:14 is repetition, not a necessary separate clip. Combined source-window sum 28 seconds; rendered duration must be checked and remain <=30 seconds."
+    }
+  ]
+}

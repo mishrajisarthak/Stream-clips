@@ -1,0 +1,39 @@
+{
+  "stream_id": "FDEGl0KNElI",
+  "clips": [
+    {
+      "id": "FDEGl0KNElI-no-gaali",
+      "title": "Gaali toh main deta hi nahi",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 4556,
+          "end": 4575,
+          "purpose": "REVIEW WINDOW: Respectful introduction, denial of abusive language, and contradictory insults in the same exchange."
+        }
+      ],
+      "total_duration": 19.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. The captioned speaker calls the person respected and says he never abuses him. The same passage inserts insults while continuing to deny using them. The denial and examples contradict each other within one short exchange. Why it works: A claim of perfect respect contradicts itself almost immediately. Ending: Stop after the first complete contradiction; do not extend through the later threats/repetition. The surrounding conversation mentions Drago, but the target and speaker identities must be verified. This is in-game conversational roasting, not a verified claim about a real person. Preserve the respectful setup and denial so the insult is not isolated out of context. Trim at the first completed denial/insult contradiction within this review window; the end is not an audio-verified boundary. No gameplay outcome is asserted. Exclude: Later threats and repeated insulting denials; account/friend-request chat from 01:16:49. Context checks: Read 01:15:00–01:17:40; this covers at least 60 seconds before/after the section. Searched Drago, respect, abuse and related terms throughout the source. The similar denial at 01:17:31 is a later repeat and not essential. Combined source-window sum 19 seconds; rendered duration must be checked and remain <=30 seconds."
+    },
+    {
+      "id": "FDEGl0KNElI-hindi-dlc",
+      "title": "Hindi ka DLC unlock nahi tha",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 5481,
+          "end": 5496,
+          "purpose": "REVIEW WINDOW: English confusion, request for Hindi, then the Hindi-loading/DLC apology."
+        }
+      ],
+      "total_duration": 15.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. One captioned voice says the English is not being understood. The conversation asks to speak Hindi. The reply apologises and says Hindi took time to load because the DLC was not unlocked. Why it works: An ordinary language request receives a gaming-themed excuse. Ending: Stop immediately after the DLC punchline. Two conversational roles are suggested by captions, but identities and which voice says the punchline are unverified. Keep the request and apology together; do not subtitle the garbled English preceding it as an invented exact quote. Resolve whether my part is actually my bad from audio. The joke does not require a gameplay outcome or earlier round. Exclude: Earlier skin requests and unclear English lines; subsequent combat callouts after the DLC punchline. Context checks: Read 01:30:10–01:32:50, exceeding 60 seconds before/after the section. Searched Hindi, DLC and the preceding English phrase across all captions. The earlier Hindi remark around 00:43:09 is separate; the request and reply here supply the full setup. Combined source-window sum 15 seconds; rendered duration must be checked and remain <=30 seconds."
+    }
+  ]
+}

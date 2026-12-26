@@ -8,6 +8,9 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2026-12-25 | [Aa jao acche se flash kra jai   | Valorant Ranked — 3 unverified review candidates](streams/2026-12-25_aa-jao-acche-se-flash-kra-jai_ENRAkiMyysE/README.md) | [![ENRAkiMyysE thumbnail](https://i.ytimg.com/vi/ENRAkiMyysE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ENRAkiMyysE) |
+| 2026-12-25 | [Aa jao accge se flash kra jai   | Valorant Ranked — 2 unverified review candidates](streams/2026-12-25_aa-jao-accge-se-flash-kra-jai_FDEGl0KNElI/README.md) | [![FDEGl0KNElI thumbnail](https://i.ytimg.com/vi/FDEGl0KNElI/maxresdefault.jpg)](https://www.youtube.com/watch?v=FDEGl0KNElI) |
+| 2026-12-24 | [Jab Chamber ka hai sath to darne ki kya baat  | Valorant Ranked — 3 unverified review candidates](streams/2026-12-24_jab-chamber-ka-hai-sath_BGbrfvVtUF0/README.md) | [![BGbrfvVtUF0 thumbnail](https://i.ytimg.com/vi/BGbrfvVtUF0/maxresdefault.jpg)](https://www.youtube.com/watch?v=BGbrfvVtUF0) |
 | 2026-12-22 | [Am I the real whiff king? — 2 unverified conversation candidates](streams/2026-12-22_am-i-the-real-whiff-king_2ispvyUIgsQ/README.md) | [![2ispvyUIgsQ thumbnail](https://i.ytimg.com/vi/2ispvyUIgsQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=2ispvyUIgsQ) |
 | 2026-12-20 | [Valorant is haunting me now — Ranked](streams/2026-12-20_valorant-is-haunting-me-now_B3d3zdfPYic/README.md) | [![B3d3zdfPYic thumbnail](https://i.ytimg.com/vi/B3d3zdfPYic/maxresdefault.jpg)](https://www.youtube.com/watch?v=B3d3zdfPYic) |
 | 2026-12-20 | [I Thought I Was a Neon Main… Until This Happened!](streams/2026-12-20_i-thought-i-was-a-neon-main_fwe9C3Sj4Pk/README.md) | [![fwe9C3Sj4Pk thumbnail](https://i.ytimg.com/vi/fwe9C3Sj4Pk/maxresdefault.jpg)](https://www.youtube.com/watch?v=fwe9C3Sj4Pk) |

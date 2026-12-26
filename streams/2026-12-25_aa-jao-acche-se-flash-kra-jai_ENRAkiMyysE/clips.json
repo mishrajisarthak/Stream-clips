@@ -1,0 +1,66 @@
+{
+  "stream_id": "ENRAkiMyysE",
+  "clips": [
+    {
+      "id": "ENRAkiMyysE-routine-reels",
+      "title": "Toilet ka time Reels decide karti hain",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 12682,
+          "end": 12698,
+          "purpose": "REVIEW WINDOW: What-do-you-do question and literal daily-routine reply, including the bodily-function setup."
+        },
+        {
+          "start": 12709,
+          "end": 12716,
+          "purpose": "REVIEW WINDOW: Follow-up about how long, answered by saying it depends on the Reels."
+        }
+      ],
+      "total_duration": 23.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. Someone asks what the creator does; the reply lists everyday activities, including using the toilet. A follow-up asks how long that activity takes. The reply says it depends on the quality of the Reels. Why it works: A normal introduction becomes a literal daily-routine list. Ending: End after the Reels-dependent answer, before the join/thanks message. Preserve the question, the toilet mention and the follow-up; without those the Reels punchline is disconnected. The omitted middle contains extra routine/streaming lines, not a different event. Make the join natural without inventing uninterrupted speech. Participant identities are unverified; do not identify a minor or real person from a gaming name. This is verbal comedy, not an actual measured account of anyone’s habits. Exclude: Unnecessary routine repetitions, joining/thank-you announcements and subsequent channel promotion. Context checks: Read 03:30:10–03:33:10, exceeding 60 seconds before/after all sections. Searched what-do-you-do, routine, duration and Reels terms across all captions. An earlier job question around 00:22:07 is separate and not needed to understand this immediate exchange. Combined source-window sum 23 seconds; rendered duration must be checked and remain <=30 seconds."
+    },
+    {
+      "id": "ENRAkiMyysE-own-view-chat",
+      "title": "Apni watching se chat kaise karun?",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 6530,
+          "end": 6547,
+          "purpose": "REVIEW WINDOW: Request for viewers to chat, own-view explanation, then speaking-versus-typing self-roast."
+        }
+      ],
+      "total_duration": 17.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. The speaker complains that several people are watching but only one is chatting. He says one of the views is his own and asks how he should chat. He explains that he is already chatting continuously by speaking aloud. Why it works: A demand for everyone to chat ends in an exception for the streamer himself. Ending: Stop after the useful chatter/self-roast line, before the next greeting. Likely a creator monologue addressed to stream chat, not teammate dialogue. Viewer counts are spoken claims, not verified analytics. Keep the initial request so the own-view exception and spoken-chat answer make sense. Do not add fake chat bubbles or invented audience replies. No gameplay result is required. Exclude: The preceding Alt-F4 boast and the later poll/like-count discussion. Context checks: Read 01:47:35–01:50:15, exceeding 60 seconds before/after this scene. Searched own-view, chatter and related phrases throughout the source; subsequent likes/poll counts are another topic. Combined source-window sum 17 seconds; rendered duration must be checked and remain <=30 seconds."
+    },
+    {
+      "id": "ENRAkiMyysE-subscribe-kill",
+      "title": "Subscribe karne gaya… maar diya?",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 7494,
+          "end": 7504,
+          "purpose": "REVIEW WINDOW: Subscription request, objection that the game is still going, and instruction to search YouTube."
+        },
+        {
+          "start": 7525,
+          "end": 7538,
+          "purpose": "REVIEW WINDOW: Do-not-shoot/offline subscription plea, actual intervening action if present, then the admission and stream reaction."
+        }
+      ],
+      "total_duration": 23.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "REVIEW WINDOWS ONLY. Audio, speakers and final boundaries are unverified. Exact opening/closing dialogue is unknown; JSON strings are deliberately empty. The captions ask the other players to subscribe; a reply says they are in the middle of a game. Later captions contain an offline/subscription remark and a request not to shoot. A voice says it killed someone, followed by a response saying it was seen on stream. Why it works: A mid-game subscription request may turn into a betrayal joke. Ending: Stop after the stream-seen response, before the weapon-only discussion. GAMEPLAY VERIFICATION REQUIRED. The roles, who asked not to shoot, who was killed and whether the admission refers to that person are unverified. Do not state a deliberate betrayal unless video/audio confirms it. Preserve the request and actual action, not merely request → admission. Verify the complete action lies within the second narrow window; expand review if needed and reject if a complete story cannot fit 30 seconds. The proposed 23-second sum leaves room for a necessary brief adjustment, subject to validation. Exclude: Unrelated YouTuber-name discussion between the sections, later weapon-only settings, network complaints and subsequent gameplay. Context checks: Read 02:02:40–02:06:38, covering at least 60 seconds before/after the two sections. Searched mid-game, offline, do-not-shoot and seen-on-stream phrases across the complete source. This belongs to the custom/1v2 exchange introduced nearby; inspect that match to confirm players and continuity. Combined source-window sum 23 seconds; rendered duration must be checked and remain <=30 seconds."
+    }
+  ]
+}

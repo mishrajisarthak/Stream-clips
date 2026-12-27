@@ -1,0 +1,78 @@
+{
+  "stream_id": "4P-sbAoJxsc",
+  "clips": [
+    {
+      "id": "4P-sbAoJxsc-shooting-own-team",
+      "title": "Enemy samajh ke apni team par firing",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 233,
+          "end": 259,
+          "purpose": "Keep the target call, approach, actual firing, teammate reveal and immediate room reaction."
+        }
+      ],
+      "total_duration": 26.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Partially verified from the creator-provided local export and YouTube Hindi captions. Audio and exact opening/closing words were not independently verified; the JSON dialogue strings are deliberately empty. An instruction to shoot turns into realisation that the target is a teammate. The friend points out a player and asks the creator to fire. The creator approaches and fires before asking who he is shooting. The reply identifies teammates; the group reacts to the confusion. End after the heavy-mistake reaction, before the prone/reload-button complaint. Keep the actual firing and both faces when the uploaded edit enlarges the room view. Do not replace the attempt with the opening teaser. The friend/teacher roles are clear from context but exact individual lines still need audio confirmation. Caption guides for the reveal and ending include teammates and heavy mistake; do not invent a teamkill. Visual evidence: Local export reviewed at source 03:53–04:17 in sparse samples, with denser one-second samples at 03:57–04:04. Firing, falling ammunition, a nearby team-marked target, the burned-in teammates reveal, and the subsequent enlarged room reaction are visible. This establishes firing toward a teammate, not a teammate kill or friendly damage. Context search: Read 02:53–05:19, at least 60 seconds before/after the proposed section. Searched team/recording/shooting references across the full upload. The opening 00:00–00:08 is a teaser of this material, so it is not a second clip. Earlier reload/prone complaints are a separate control issue, not the cause claimed here. Exclude: The next prone/reload-button conversation from about 04:20 and the earlier unrelated kill claim."
+    },
+    {
+      "id": "4P-sbAoJxsc-fourth-game-ronaldo",
+      "title": "Chautha game hai—Ronaldo ban jaun?",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 409,
+          "end": 429,
+          "purpose": "Keep confusion over the controls, easy-game remark, and the fourth-game/Ronaldo comeback."
+        }
+      ],
+      "total_duration": 20.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Partially verified from the creator-provided local export and YouTube Hindi captions. Audio and exact opening/closing words were not independently verified; the JSON dialogue strings are deliberately empty. A supposedly easy game becomes a debate over impossible expectations. The conversation asks where the player is going and whether he understands the controls. The creator says there are too many controls and remarks that people call the game easy. He points out this is only his fourth game and asks whether he is expected to become Ronaldo. End on the Ronaldo comparison before the next player-name topic. Preserve both sides of the exchange rather than just the final Ronaldo line. These are upload source times, not raw recording or Premiere sequence times. The exact speaker switch and the last word of the comparison remain caption-based and need an audio trim check. Visual evidence: Source frames at 06:54 and 07:06 show the gameplay/spectator screen and both people in the room. No particular mechanical failure, viewer count or player skill level is asserted from these frames. The joke is verbal. Context search: Read 05:49–08:09 using overlapping context windows. Searched game-count, easy-game, controls and Ronaldo references through the full upload. The six-year-old account claim near 00:30 concerns account age, not six years of active experience; do not frame it as proven lying or add it as a false contradiction. Exclude: The separate pro/bots conversation, the six-year account-age statement, and the Saubhagya/new-player topic beginning shortly afterward."
+    },
+    {
+      "id": "4P-sbAoJxsc-revive-call",
+      "title": "Revive Me daba raha hoon baar-baar",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 533,
+          "end": 549,
+          "purpose": "Keep the revive requests, why nobody is coming, the question about the button and the Revive Me answer."
+        }
+      ],
+      "total_duration": 16.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Partially verified from the creator-provided local export and YouTube Hindi captions. Audio and exact opening/closing words were not independently verified; the JSON dialogue strings are deliberately empty. Repeated revive requests turn into a question about what the player is pressing. The eliminated player asks player three to revive him. He complains that the player is not coming; his friend asks what he is pressing. The reply says he is pressing Revive Me repeatedly. Stop after that answer and the immediate short reaction, before the money/shop discussion. The comic exchange is requesting help versus treating the request as the action. Do not claim the game is bugged, that the creator was actively reviving someone, or that a button press caused a revival. Keep the friend question and the response together. Exact button presses and voice boundaries are not independently audio-verified. Visual evidence: Sparse frames in source 08:54–09:06 show an eliminated/spectator screen, teammate movement and the uploaded REVIVE emphasis with room reactions. The original death is not inside this proposed section. A quick-chat request does not itself prove self-revival; no successful revive or broken mechanic is claimed. Context search: Read 07:53–10:12, exceeding 60 seconds before/after this section. Searched revive and money references throughout the upload. The earlier fight/downing at 08:14–08:50 provides broader game context; the request and eliminated/spectator display establish the necessary state in this short section. The later actual revival near 10:09 is a separate action, not the result of pressing the request. Exclude: The money/payment and buy-back navigation discussion after 09:09, and the separate revival near 10:09."
+    },
+    {
+      "id": "4P-sbAoJxsc-loss-honest-review",
+      "title": "Haar ke baad: maza aaya? Bilkul nahi",
+      "priority": "medium",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 650,
+          "end": 669,
+          "purpose": "Keep enemy approach, combat/aiming, elimination and the brief did-we-die exchange."
+        },
+        {
+          "start": 685,
+          "end": 691,
+          "purpose": "Keep the hope-you-enjoyed outro and the immediate negative response."
+        }
+      ],
+      "total_duration": 25.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Partially verified from the creator-provided local export and YouTube Hindi captions. Audio and exact opening/closing words were not independently verified; the JSON dialogue strings are deliberately empty. A final fight ends in a blunt review of how much fun the session was. A nearby opponent and warning establish the final encounter. The player aims, gets eliminated and asks whether the team has died. The later outro hopes viewers enjoyed it; the existing edit immediately answers that they did not. End on the negative response and its facial reaction before the final goodbye. Keep the actual encounter in the first section; do not use only a death screen followed by the final reply. The denial is present in the uploaded edit; do not claim a particular person spoke it without listening. Never suggest the second section immediately followed the elimination without the omitted time. Combined selected source duration is 25 seconds, leaving at most five seconds for any later editorial additions. Visual evidence: Local source frames at 10:50, 10:52, 10:54, 10:56, 10:58, 11:00, 11:02, 11:04, 11:06 and 11:08 show approach/cover, aiming, elimination and the elimination replay. Source 11:25 and 11:28 show the room outro and burned-in BILKUL emphasis. Sampled frames do not identify every shot or prove why the fight was lost. Context search: Read 09:14–11:35, clamped to the 695.15-second local export end. Searched elimination, defeat, enjoyment and outro phrases through the complete captions. The gap removes the old-ID/game-quality discussion, not an earlier necessary fight or promise. Preserve the obvious chronological jump to the outro. Exclude: The gap from 11:09–11:25, unrelated old-account/game-quality talk, and the final goodbye after the answer."
+    }
+  ]
+}

@@ -132,3 +132,7 @@ The setup, response, payoff and intended ending were screened against the contex
 Screened the available Hindi captions locally, searched relevant repeated terms across the complete source, and read the surrounding windows listed per candidate. Reused cached material where already available. This is not an exhaustive audiovisual review. Source-window sums were calculated locally and must pass the standard-library validator before publication. Gameplay-dependent candidates are explicitly review-only. No audio was heard, no paid API or Astra was used, and no dependency was installed. No full stream was downloaded. Narrow silent footage retrieval was attempted for relevant gameplay but did not establish the action; retain the verification markers.
 
 [Back to archive](../../README.md)
+
+## Supplemental verified 4K round audit
+
+[Teen confirmed Jett 4K rounds: individual kills, ace outcomes and editor context](4k-rounds.md) · [Structured source selections](4k-rounds.json). Local source gameplay/HUD checked; exact audio dialogue remains unverified. Suggested source-selection budgets: 17s, 23s, 27s. Full-round review ranges are context, not finished clips. Existing candidates above retain their original verification status.

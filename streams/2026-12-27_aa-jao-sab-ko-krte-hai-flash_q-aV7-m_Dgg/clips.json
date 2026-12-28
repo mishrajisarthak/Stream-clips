@@ -1,0 +1,54 @@
+{
+  "stream_id": "q-aV7-m_Dgg",
+  "clips": [
+    {
+      "id": "q-aV7-m_Dgg-skins-now-gareeb",
+      "title": "Skins almost saari… ab main gareeb",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 2090,
+          "end": 2096,
+          "purpose": "REVIEW WINDOW: Establish stopping skin purchases and the now-gareeb claim."
+        },
+        {
+          "start": 2140,
+          "end": 2156,
+          "purpose": "REVIEW WINDOW: Collection question, almost-every-good-skin reply, wanted purchases and return to the gareeb excuse."
+        }
+      ],
+      "total_duration": 22.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY; REVIEW WINDOWS, not exact extract-ready cuts. Hindi automatic captions were screened. No audio or footage was independently reviewed; opening/closing dialogue strings are empty because exact wording is unknown. A claim of being too broke to buy skins sits beside an enthusiastic collection description. The captioned voice says it has stopped buying skins and is now gareeb. Another question asks about a collection; the reply says it owns almost every good skin in that collection. The reply lists more wanted purchases, then returns to the same gareeb explanation. End after the repeated gareeb/no-more-buying line, before the greeting changes the subject. Keep the admission, collection description and return to the excuse together. The precise collection name is garbled in ASR; verify it rather than autocorrecting it into a guessed name. The speaker says almost every good skin from one collection, not every Valorant skin. This is a spoken self-roast, not verified inventory or a factual assessment of anyone’s finances. Preserve the real source order and make the roughly 44-second jump clear. Creator/other voice identities are unverified. Context checks: Read 00:33:40–00:37:00, exceeding 60 seconds before/after the selected sections. Searched gareeb, buying-skins and the collection references across all 2,494 cleaned cues. The two selected sections are one connected skin conversation; intervening Ion/Sheriff discussion is not a separate joke. Exclude: Intervening technical skin preferences, hello-friends greeting after about 00:35:55, the following camera-placement conversation and any invented inventory overlays."
+    },
+    {
+      "id": "q-aV7-m_Dgg-family-friendly-word-stock",
+      "title": "Family-friendly mode… words bulk mein pending",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 8320,
+          "end": 8325,
+          "purpose": "REVIEW WINDOW: Introduce the warning that another participant is streaming family-friendly content."
+        },
+        {
+          "start": 8640,
+          "end": 8649,
+          "purpose": "REVIEW WINDOW: Return to whose family-friendly stream is being discussed and identify the referenced participant by gaming name."
+        },
+        {
+          "start": 8659,
+          "end": 8664,
+          "purpose": "REVIEW WINDOW: Keep the stockpiling-words and release-them-in-bulk-after-the-person-leaves punchline."
+        }
+      ],
+      "total_duration": 19.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY; REVIEW WINDOWS, not exact extract-ready cuts. Hindi automatic captions were screened. No audio or footage was independently reviewed; opening/closing dialogue strings are empty because exact wording is unknown. A request to behave politely gets a delayed confession about saving up words. The captions warn that another participant’s stream is family friendly. Later someone asks what that means and the conversation points to the participant called Mela Babu. A voice says it is collecting words to release in bulk after that person leaves. End after the bulk/when-he-leaves sentence, before the separate reply about bulk and the next topic. This is one setup/callback story across a roughly five-minute source gap, not three independent clips. Retain both the original warning and the later clarification so the saved-up-words line has a referent. Use a clear skip or callback presentation rather than claiming uninterrupted dialogue. The captions attribute family-friendly streaming to another participant, not necessarily the creator’s channel. Do not identify anyone’s real identity or age from a gaming name. Exact speakers and whether any line is read from chat remain unverified. Keep the joke about holding back words; do not invent the actual words that would be said. Context checks: Read 02:17:40–02:20:35 and 02:23:20–02:26:20; these cover more than 60 seconds before the original setup and after the final payoff. Searched family/friendly, Mela Babu, saving words and bulk across the complete source. Checked the later name references at roughly 02:24–02:25 to establish that Mela Babu is a participant’s gaming name; do not invent a romantic backstory from the name. The earlier family-friendly remark near 00:00:58 belongs to another conversation and is not required here. Exclude: Network/provider discussion between the selected sections, the intervening nickname/fantasy conversation, the children-growing-up aside at about 02:24:10, and the follow-on bulk discussion after about 02:24:26."
+    }
+  ]
+}

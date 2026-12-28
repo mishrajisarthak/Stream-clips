@@ -8,6 +8,7 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2026-12-27 | [Aa jao sab ko krte hai flash — 2 subtitle-only timestamp candidates](streams/2026-12-27_aa-jao-sab-ko-krte-hai-flash_q-aV7-m_Dgg/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/q-aV7-m_Dgg/maxresdefault.jpg)](https://www.youtube.com/watch?v=q-aV7-m_Dgg) |
 | 2026-12-27 | [PC Gamer Tries Free Fire — 4 timestamp picks](streams/2026-12-27_pc-gamer-tries-free-fire_4P-sbAoJxsc/README.md) | [![Free Fire thumbnail](https://i.ytimg.com/vi_webp/4P-sbAoJxsc/maxresdefault.webp)](https://www.youtube.com/watch?v=4P-sbAoJxsc) |
 | 2026-12-25 | [Aa jao acche se flash kra jai   | Valorant Ranked — 3 unverified review candidates](streams/2026-12-25_aa-jao-acche-se-flash-kra-jai_ENRAkiMyysE/README.md) | [![ENRAkiMyysE thumbnail](https://i.ytimg.com/vi/ENRAkiMyysE/maxresdefault.jpg)](https://www.youtube.com/watch?v=ENRAkiMyysE) |
 | 2026-12-25 | [Aa jao accge se flash kra jai   | Valorant Ranked — 2 unverified review candidates](streams/2026-12-25_aa-jao-accge-se-flash-kra-jai_FDEGl0KNElI/README.md) | [![FDEGl0KNElI thumbnail](https://i.ytimg.com/vi/FDEGl0KNElI/maxresdefault.jpg)](https://www.youtube.com/watch?v=FDEGl0KNElI) |

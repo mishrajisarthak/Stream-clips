@@ -1,0 +1,289 @@
+{
+  "stream_id": "BGbrfvVtUF0",
+  "source_url": "https://www.youtube.com/watch?v=BGbrfvVtUF0",
+  "source_duration_seconds": 6878.563265,
+  "deliverable": "timestamps_and_context_only",
+  "confirmed_4k_rounds": 3,
+  "timestamp_precision": "Approximate source-absolute kill times, about +/-1 second; links may preroll 2 seconds.",
+  "method": "Whole-file sparse HUD screening using local stills and OCR/template matching, followed by targeted dense still inspection of candidate kills. Not uninterrupted frame-by-frame review.",
+  "limitations": [
+    "Audio has not been listened to; reaction descriptions are caption-led.",
+    "Three creator 4Ks confirmed. Sparse discovery cannot prove that no other round was missed.",
+    "Review ranges may exceed 30 seconds; proposed source selections in clips are individually budgeted <=30 seconds."
+  ],
+  "excluded": [
+    {
+      "review_start": 2098,
+      "review_end": 2110,
+      "reason": "Around 00:35:00, Omen ace request is a spectated teammate after creator death, not creator 4K."
+    }
+  ],
+  "rounds": [
+    {
+      "id": "4k-01",
+      "map": "Sunset",
+      "round_number": 1,
+      "score_before": "0-0",
+      "score_after": "1-0",
+      "weapon": "Classic",
+      "review_start": 333,
+      "active_start_approx": 334,
+      "round_result_visible_by": 376,
+      "review_end": 384,
+      "kills": [
+        {
+          "ordinal": 1,
+          "time_seconds_approx": 341,
+          "timecode": "00:05:41",
+          "victim_display_name": "herwhisperer",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=339s"
+        },
+        {
+          "ordinal": 2,
+          "time_seconds_approx": 354,
+          "timecode": "00:05:54",
+          "victim_display_name": "Reyna",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=352s"
+        },
+        {
+          "ordinal": 3,
+          "time_seconds_approx": 357,
+          "timecode": "00:05:57",
+          "victim_display_name": "Tandoori cat",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=355s"
+        },
+        {
+          "ordinal": 4,
+          "time_seconds_approx": 375,
+          "timecode": "00:06:15",
+          "victim_display_name": "HalfSidedRomeo",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=373s"
+        }
+      ],
+      "context": "Opening pistol: Jett Classic se chaar kills, team round jeetti hai.",
+      "fifth_attempt": null,
+      "outcome": "Ace available nahi tha: teammate SHOTO (Neon) ne enemy Jett ko lagbhag 05:55-05:57 par, tumhare fourth kill se pehle, maar diya tha. Isko fifth-kill whiff mat bolo.",
+      "reaction": [
+        376,
+        384
+      ],
+      "reaction_context": "Round win ke turant baad exchange. Exact dialogue audio se verify nahi kiya.",
+      "player": "BabaTichkule",
+      "agent": "Jett",
+      "gameplay_verification": "verified from local source frames, creator kill feed and HUD",
+      "fourth_kill_seconds_approx": 375
+    },
+    {
+      "id": "4k-02",
+      "map": "Icebox",
+      "round_number": 9,
+      "score_before": "4-4",
+      "score_after": "4-5",
+      "weapon": "Operator",
+      "review_start": 2553,
+      "active_start_approx": 2554,
+      "round_result_visible_by": 2621,
+      "review_end": 2625,
+      "kills": [
+        {
+          "ordinal": 1,
+          "time_seconds_approx": 2572,
+          "timecode": "00:42:52",
+          "victim_display_name": "Sage",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=2570s"
+        },
+        {
+          "ordinal": 2,
+          "time_seconds_approx": 2583,
+          "timecode": "00:43:03",
+          "victim_display_name": "Raze",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=2581s"
+        },
+        {
+          "ordinal": 3,
+          "time_seconds_approx": 2585,
+          "timecode": "00:43:05",
+          "victim_display_name": "Kaalal",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=2583s"
+        },
+        {
+          "ordinal": 4,
+          "time_seconds_approx": 2597,
+          "timecode": "00:43:17",
+          "victim_display_name": "mochie",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=2595s"
+        }
+      ],
+      "context": "Final Swiftplay round, 4-4 score. Jett Operator se four kills; last Killjoy ke liye Blade Storm attempt.",
+      "fifth_attempt": [
+        2610,
+        2617
+      ],
+      "outcome": "Last enemy Killjoy tumhe lagbhag 43:36 par maar deti hai. Uske baad remaining Phoenix teammate bhi marta hai; team 4-5 se haarti hai. Teammate ne ace steal karke round nahi jitaya.",
+      "reaction": [
+        2616,
+        2624
+      ],
+      "reaction_context": "Captions mein failed attempt ke baad self-roast aur nice-shot exchange ka lead. Exact words aur speaker audio se verify karna.",
+      "player": "BabaTichkule",
+      "agent": "Jett",
+      "gameplay_verification": "verified from local source frames, creator kill feed and HUD",
+      "fourth_kill_seconds_approx": 2597
+    },
+    {
+      "id": "4k-03",
+      "map": "Sunset",
+      "round_number": 2,
+      "score_before": "1-0",
+      "score_after": "2-0",
+      "weapon": "Guardian / rifle",
+      "review_start": 4685,
+      "active_start_approx": 4686,
+      "round_result_visible_by": 4746,
+      "review_end": 4754,
+      "kills": [
+        {
+          "ordinal": 1,
+          "time_seconds_approx": 4705,
+          "timecode": "01:18:25",
+          "victim_display_name": "SinisterGod",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=4703s"
+        },
+        {
+          "ordinal": 2,
+          "time_seconds_approx": 4715,
+          "timecode": "01:18:35",
+          "victim_display_name": "Hathoda",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=4713s"
+        },
+        {
+          "ordinal": 3,
+          "time_seconds_approx": 4721,
+          "timecode": "01:18:41",
+          "victim_display_name": "Kratom",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=4719s"
+        },
+        {
+          "ordinal": 4,
+          "time_seconds_approx": 4730,
+          "timecode": "01:18:50",
+          "victim_display_name": "小白熊",
+          "url": "https://www.youtube.com/watch?v=BGbrfvVtUF0&t=4728s"
+        }
+      ],
+      "context": "Jett rifle 4K. Captions ka ace request 01:18:41 par third kill ke aas-paas aata hai; usse pehle ke do kills bhi isi round mein hain.",
+      "fifth_attempt": [
+        4739,
+        4744
+      ],
+      "outcome": "Last enemy Clumsy (Deadlock) tumhe lagbhag 01:19:03 par maar deti hai. Team phir bhi 2-0 round jeetti hai. Final enemy ko kis teammate ne maara, is report mein assert nahi kiya gaya.",
+      "reaction": [
+        4743,
+        4754
+      ],
+      "reaction_context": "Captions mein apne last fight par self-roast aur pehle shots ki tareef ka lead. Exact dialogue aur speakers audio se verify karna.",
+      "player": "BabaTichkule",
+      "agent": "Jett",
+      "gameplay_verification": "verified from local source frames, creator kill feed and HUD",
+      "fourth_kill_seconds_approx": 4730
+    }
+  ],
+  "clips": [
+    {
+      "id": "4k-01-selects",
+      "title": "Sunset 4K - Classic",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 338,
+          "end": 342,
+          "purpose": "First enemy ko engage karna aur first kill"
+        },
+        {
+          "start": 352,
+          "end": 359,
+          "purpose": "Second aur third kills; teammate ka separate kill bhi isi passage mein"
+        },
+        {
+          "start": 373,
+          "end": 379,
+          "purpose": "Fourth kill aur WON confirmation"
+        }
+      ],
+      "total_duration": 17,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Opening pistol: Jett Classic se chaar kills, team round jeetti hai. Ace available nahi tha: teammate SHOTO (Neon) ne enemy Jett ko lagbhag 05:55-05:57 par, tumhare fourth kill se pehle, maar diya tha. Isko fifth-kill whiff mat bolo. Gameplay verified; audio dialogue and final edit joins not verified. These are separate source selections, not a continuous passage or rendered clip. Keep each finished Short <=30s including added intro/outro; trim these selections if needed. Never connect separate rounds as one ace."
+    },
+    {
+      "id": "4k-02-selects",
+      "title": "Icebox 4K - Operator",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 2570,
+          "end": 2573,
+          "purpose": "Operator first kill setup aur confirmation"
+        },
+        {
+          "start": 2581,
+          "end": 2587,
+          "purpose": "Second aur third Operator kills"
+        },
+        {
+          "start": 2595,
+          "end": 2599,
+          "purpose": "Fourth Operator kill"
+        },
+        {
+          "start": 2611,
+          "end": 2621,
+          "purpose": "Actual fifth attempt, own death aur immediate aftermath"
+        }
+      ],
+      "total_duration": 23,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Final Swiftplay round, 4-4 score. Jett Operator se four kills; last Killjoy ke liye Blade Storm attempt. Last enemy Killjoy tumhe lagbhag 43:36 par maar deti hai. Uske baad remaining Phoenix teammate bhi marta hai; team 4-5 se haarti hai. Teammate ne ace steal karke round nahi jitaya. Gameplay verified; audio dialogue and final edit joins not verified. These are separate source selections, not a continuous passage or rendered clip. Keep each finished Short <=30s including added intro/outro; trim these selections if needed. Never connect separate rounds as one ace."
+    },
+    {
+      "id": "4k-03-selects",
+      "title": "Sunset 4K - Guardian / rifle",
+      "priority": "high",
+      "verification": "partially_verified",
+      "segments": [
+        {
+          "start": 4703,
+          "end": 4708,
+          "purpose": "First kill ka actual engagement"
+        },
+        {
+          "start": 4713,
+          "end": 4717,
+          "purpose": "Second kill"
+        },
+        {
+          "start": 4719,
+          "end": 4723,
+          "purpose": "Third kill aur ace-request caption lead"
+        },
+        {
+          "start": 4728,
+          "end": 4732,
+          "purpose": "Fourth kill"
+        },
+        {
+          "start": 4739,
+          "end": 4749,
+          "purpose": "Fifth enemy fight, own death, team win aur immediate reaction"
+        }
+      ],
+      "total_duration": 27,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Jett rifle 4K. Captions ka ace request 01:18:41 par third kill ke aas-paas aata hai; usse pehle ke do kills bhi isi round mein hain. Last enemy Clumsy (Deadlock) tumhe lagbhag 01:19:03 par maar deti hai. Team phir bhi 2-0 round jeetti hai. Final enemy ko kis teammate ne maara, is report mein assert nahi kiya gaya. Gameplay verified; audio dialogue and final edit joins not verified. These are separate source selections, not a continuous passage or rendered clip. Keep each finished Short <=30s including added intro/outro; trim these selections if needed. Never connect separate rounds as one ace."
+    }
+  ]
+}

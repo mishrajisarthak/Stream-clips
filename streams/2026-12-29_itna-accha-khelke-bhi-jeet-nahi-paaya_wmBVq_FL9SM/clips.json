@@ -1,0 +1,22 @@
+{
+  "stream_id": "wmBVq_FL9SM",
+  "clips": [
+    {
+      "id": "wmBVq_FL9SM-premature-goodbye",
+      "title": "Bye bye, well played… laga hum haar gaye!",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 1091,
+          "end": 1108,
+          "purpose": "REVIEW WINDOW: Premature bye/well-played, surprised reaction and thought-we-had-lost explanation; retain visible cause if established."
+        }
+      ],
+      "total_duration": 17.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: A player starts saying goodbye before realising the situation may not be finished. Setup: The captioned voice says bye bye, well played around 18:13. Build-up: Surprised exclamations and captioned laughter immediately follow; the actual scoreboard/game event must be checked. Payoff: The voice explains that it thought the team had already lost. Ending: End after that repeated explanation around 18:26, before the new Neon instruction and later 1v1 complaint. GAMEPLAY VERIFICATION REQUIRED. No matching downloaded source was found in checked Desktop/Downloads listings. One 360p video-only frame request near 18:15 failed HTTP 403 Forbidden; no frame was reviewed. Confirm the score, round/match state, visible trigger, player versus spectator identity and whether existing source edits join different rounds. This window is not proof that the match was still alive or that it was eventually won. Do not fabricate victory, a clutch or a failed 1v1 from the verbal confusion. Confirm which voice says goodbye and which gives the explanation. If the cause lies outside this 17-second review window, include it within the 30-second finished cap or reject. Context search: Screened all 240 cleaned cues and read 00:17:00–00:19:55, exceeding 60 seconds before/after the selected window. Searched thought-we-lost/bye/clone/failure terms throughout the video. The later goodbye near 19:42 is a separate closing exchange; the later 18:41–18:55 1v1 failure is not automatically this joke's outcome. Also read 14:10–16:45 around the clone-kick line, which is not joined to this moment. Exclude: Neon instructions after 18:28, the separate later 1v1 complaint, the final stream sign-off, unrelated clone-kick material and any scoreboard/result overlay not verified from footage."
+    }
+  ]
+}

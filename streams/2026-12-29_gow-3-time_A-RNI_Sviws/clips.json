@@ -1,0 +1,76 @@
+{
+  "stream_id": "A-RNI_Sviws",
+  "clips": [
+    {
+      "id": "A-RNI_Sviws-shaadi-mama-clarification",
+      "title": "Shaadi aapki… dobara? Arre, mama ki!",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 318,
+          "end": 324,
+          "purpose": "REVIEW WINDOW: Wedding mention, whose-wedding question and joking second-marriage assumption."
+        },
+        {
+          "start": 357,
+          "end": 366,
+          "purpose": "REVIEW WINDOW: Mama clarification and wedding congratulations; resolve the misunderstanding."
+        }
+      ],
+      "total_duration": 15.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: A normal wedding update gets interpreted as a second marriage. Setup: A participant or chat message says there was a wedding after the Delhi-trip discussion. Build-up: The responding voice jokingly asks whether it was the person's own wedding, again. Payoff: The later clarification says mama's wedding, followed by congratulations. Ending: Stop after the congratulations; leave out the unrelated sports-bra prompt and video promotion. May be the creator reading viewer chat rather than two spoken teammate voices. Confirm who says or types each line, whether mama is the actual clarification and where complete words end. Treat remarriage as teasing, not verified biography. Preserve the approximately 33-second gap explicitly; remove the unrelated prompt in that gap. The stream title says GOW, but this is early conversational material around Valorant setup. Context search: Read 00:04:00–00:07:30, exceeding 60 seconds before/after both selected portions. Searched shaadi/mama through all 2,884 cleaned source cues. The later 02:44:31 marriage remark belongs to a different AI/editing conversation, so do not combine it with this wedding exchange. The earlier Delhi-trip question establishes why the subject arose but the selected wedding mention supplies the necessary premise. Exclude: The unrelated sports-bra prompt at 05:27, other greetings, video promotion and the different late marriage/AI discussion. Do not imply that the real participant remarried."
+    },
+    {
+      "id": "A-RNI_Sviws-raze-chill-wrong-person",
+      "title": "Raze bhai chill… par Raze bol hi nahi raha!",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 7298,
+          "end": 7314,
+          "purpose": "REVIEW WINDOW: Raze-chill instruction, denial that Raze is speaking and complaint about getting a bad name."
+        },
+        {
+          "start": 7349,
+          "end": 7356,
+          "purpose": "REVIEW WINDOW: Repeated Raze-chill request and the can't-even-do-anything comeback; strongest verbal ending."
+        }
+      ],
+      "total_duration": 23.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: The lobby tells the wrong person to calm down. Setup: An earlier voice is frustrated about repeated agent-role and entry calls; someone then says Raze bhai, chill. Build-up: A voice protests that Raze is not even speaking and that its name is being spoiled. Payoff: When the Raze-chill request returns, the response shifts into the can't-even-do-anything comeback. Ending: End on that comeback around 02:02:35, before the song, waking-up and streamer-count conversation. Keep both the instruction and protest, then the later repeat/comeback. Raze is a caption-led gaming reference, not a verified real identity or confirmed creator agent. Audio and HUD are needed to attribute the frustrated voice, defender and last reply accurately. Do not claim a specific player is silent in fact: that is what the captioned reply says. Show the 35-second source jump rather than implying continuous dialogue. No gameplay performance or kill outcome is asserted. Context search: Read 02:00:00–02:03:10 and 02:01:00–02:04:00, exceeding 60 seconds before/after selected portions. Searched chill/name-spoiling through the complete 2,884-cue source, then expanded to the earlier 01:43:15–01:46:10 agent-call argument and 01:52:00–01:54:25 over-coaching passage. Those explain frustration but are not separate earlier punchlines to splice in. The 02:02:29 repetition is the connected callback and is retained in one story. Exclude: The full earlier agent-selection argument, repeated frustration, unrelated stream promotion, the song/waking-up lines after the callback and actual music. No music should be extracted or added as part of this timestamp-only report."
+    },
+    {
+      "id": "A-RNI_Sviws-ads-ambani-reality",
+      "title": "Do ads aaye… Ambani ban gaya?",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 9443,
+          "end": 9454,
+          "purpose": "REVIEW WINDOW: Two-ad complaint, Ambani tease and exaggerated rich-person comeback."
+        },
+        {
+          "start": 9462,
+          "end": 9473,
+          "purpose": "REVIEW WINDOW: Two hours of shouting: ask how much it earns and retain the max-three answer."
+        },
+        {
+          "start": 9476,
+          "end": 9483,
+          "purpose": "REVIEW WINDOW: Nazar reaction and even-four-doesn't-come rebuttal; final reality check."
+        }
+      ],
+      "total_duration": 29.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: Two adverts are treated as proof the streamer has become Ambani. Setup: A captioned line says two ads appeared while watching live, followed by the rich-now teasing. Build-up: The reply exaggerates its wealth, then asks what two hours of shouting would actually earn. Payoff: The max-three answer and even-four-does-not-come reply deflate the billionaire framing. Ending: Stop after the final small-earnings rebuttal; exclude the subsequent curses and colour jokes. Speakers may be creator and quoted viewer chat, teammates or both; confirm attribution and the actual words. Treat all amounts as spoken banter, not verified income or a platform payout rule. The captioned max-three answer does not independently establish a currency. Do not guess a rupee figure or copy later garbled analytics as factual current earnings. Selected portions jump over pauses/gameplay; make skips apparent, preserve complete sentences and stay under 30 seconds including any transitions. This is late Valorant banter despite the stream's GOW title. Context search: Read 02:35:40–02:40:30, exceeding 60 seconds before/after all selected portions. Searched ad/Ambani/earnings/four through the entire source and followed the connected later six-ad complaint and analytics discussion in 02:46:00–02:49:10. Those later numbers are garbled, refer partly to another stream and are not reliable proof of current earnings. The short earlier Ambani-to-small-earnings exchange has a complete verbal ending without them. Exclude: The later analytics display/old-stream amounts, unrelated gameplay, repeated filler beyond what speech needs, post-punchline curses and colour jokes, and invented financial overlays."
+    }
+  ]
+}

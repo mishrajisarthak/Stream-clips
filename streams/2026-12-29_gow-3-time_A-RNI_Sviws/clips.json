@@ -71,6 +71,33 @@
       "opening_dialogue": "",
       "closing_dialogue": "",
       "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: Two adverts are treated as proof the streamer has become Ambani. Setup: A captioned line says two ads appeared while watching live, followed by the rich-now teasing. Build-up: The reply exaggerates its wealth, then asks what two hours of shouting would actually earn. Payoff: The max-three answer and even-four-does-not-come reply deflate the billionaire framing. Ending: Stop after the final small-earnings rebuttal; exclude the subsequent curses and colour jokes. Speakers may be creator and quoted viewer chat, teammates or both; confirm attribution and the actual words. Treat all amounts as spoken banter, not verified income or a platform payout rule. The captioned max-three answer does not independently establish a currency. Do not guess a rupee figure or copy later garbled analytics as factual current earnings. Selected portions jump over pauses/gameplay; make skips apparent, preserve complete sentences and stay under 30 seconds including any transitions. This is late Valorant banter despite the stream's GOW title. Context search: Read 02:35:40–02:40:30, exceeding 60 seconds before/after all selected portions. Searched ad/Ambani/earnings/four through the entire source and followed the connected later six-ad complaint and analytics discussion in 02:46:00–02:49:10. Those later numbers are garbled, refer partly to another stream and are not reliable proof of current earnings. The short earlier Ambani-to-small-earnings exchange has a complete verbal ending without them. Exclude: The later analytics display/old-stream amounts, unrelated gameplay, repeated filler beyond what speech needs, post-punchline curses and colour jokes, and invented financial overlays."
+    },
+    {
+      "id": "A-RNI_Sviws-papa-college-fees",
+      "title": "Papa ho? College ki fees de do!",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 4118,
+          "end": 4128,
+          "purpose": "REVIEW WINDOW: I-am-Papa identity claim and next-semester college-fee request; verify user-recalled two-lakh amount."
+        },
+        {
+          "start": 4130,
+          "end": 4134,
+          "purpose": "REVIEW WINDOW: QR offer/escalation, without inventing a visible payment code."
+        },
+        {
+          "start": 4140,
+          "end": 4153,
+          "purpose": "REVIEW WINDOW: Username clarification and applying-for-my-father-job comeback; strongest ending."
+        }
+      ],
+      "total_duration": 27,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "USER-IDENTIFIED ADDITION. TIMESTAMPS/CONTEXT ONLY; review windows, not exact extraction boundaries. Hook: A player or viewer introduces itself as Papa and immediately receives a college-fee request. Setup: The identity line is I am Papa according to ASR; the creator treats the name as a father-role claim. Build-up: The creator asks for next-semester college fees and escalates to asking whether a QR is wanted. Payoff: The clarification says Papa is the username; the reply says it thought this was an application for the father job and acted without wasting time. Ending: Stop after that job-application comeback around 01:09:12; omit the repeated explanation and later lobby invitation. User specifically identified this missed moment and recalls asking for two lakh rupees for college fees. The cached ASR garbles the numeric amount; 2 lakh is user-provided recollection, not independently heard or verified subtitle wording. Confirm the spoken amount before final captions. The name appears as Papa in ASR; exact spelling Papa/Papas and whether the identity line was spoken or read from viewer chat remain unverified. Keep the identity claim, fee request, QR escalation, username clarification and applying-for-my-father-role comeback as one story. Make the brief source gaps visible. No real fatherhood, actual payment, current tuition bill, displayed QR or gameplay outcome is verified or asserted. Audio and complete-word boundaries still need checking; exact opening/closing fields intentionally empty. Context checks: Read 01:07:20–01:10:30, exceeding 60 seconds before and after the full 01:08:38–01:09:36 conversation. Searched papa/papas/pitaji/college/fees/lakh across all 2,884 cleaned source cues. Expanded to 01:28:40–01:31:30 for the later Papa invitation: it confirms a recurring gaming-name reference but adds no necessary joke payoff. The later real-father/sleeping reference near 02:15:47 is not this username exchange. Exclude: Earlier unrelated greetings and previous-match question once identity is clear; long pauses; the repetitive pitaji explanation at 01:09:16–01:09:23; later invitation/poor-club exchange from 01:09:27; lobby code, gun inspection and the much later invite callback. Do not add a made-up transfer confirmation or claim any money was paid."
     }
   ]
 }

@@ -8,6 +8,8 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2026-12-29 | [Gow 3 time —Gow live — 3 review candidates](streams/2026-12-29_gow-3-time_A-RNI_Sviws/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/A-RNI_Sviws/maxresdefault.jpg)](https://www.youtube.com/watch?v=A-RNI_Sviws) |
+| 2026-12-29 | [Itna Accha Khelke Bhi Jeet Nahi Paaya 😭 — 1 review candidates](streams/2026-12-29_itna-accha-khelke-bhi-jeet-nahi-paaya_wmBVq_FL9SM/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi_webp/wmBVq_FL9SM/maxresdefault.webp)](https://www.youtube.com/watch?v=wmBVq_FL9SM) |
 | 2026-12-28 | [Aa jao sab ko krte hai flash lessgu —— Valorant Live — 2 review candidates](streams/2026-12-28_aa-jao-sab-ko-krte-hai-flash_EXNk41EaUJk/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/EXNk41EaUJk/maxresdefault.jpg)](https://www.youtube.com/watch?v=EXNk41EaUJk) |
 | 2026-12-28 | [I am immune to this shi* —— Valorant Live — 2 review candidates](streams/2026-12-28_i-am-immune-to-this_6TtUCq7nidE/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/6TtUCq7nidE/maxresdefault.jpg)](https://www.youtube.com/watch?v=6TtUCq7nidE) |
 | 2026-12-27 | [Aa jao sab ko krte hai flash — 2 subtitle-only timestamp candidates](streams/2026-12-27_aa-jao-sab-ko-krte-hai-flash_q-aV7-m_Dgg/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/q-aV7-m_Dgg/maxresdefault.jpg)](https://www.youtube.com/watch?v=q-aV7-m_Dgg) |

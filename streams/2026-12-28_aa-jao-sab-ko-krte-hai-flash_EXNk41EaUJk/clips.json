@@ -1,0 +1,44 @@
+{
+  "stream_id": "EXNk41EaUJk",
+  "clips": [
+    {
+      "id": "EXNk41EaUJk-grim-wall-trap",
+      "title": "Grim wall banayi… ab main hi phas gaya?",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 2023,
+          "end": 2050,
+          "purpose": "REVIEW WINDOW: Review actual wall placement, position/escape attempt, trapped-wall complaint and immediate overthinking admission; keep necessary silent action."
+        }
+      ],
+      "total_duration": 27.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: A clever Sage-wall play apparently leaves its own user confused. Setup: A late-round exchange precedes a wall that the captioned speaker calls too much of a Grim wall. Build-up: Retain the actual wall placement, position and attempt to escape or act; captions do not show this. Payoff: The voice asks where it is stuck and what to do, then admits using too much brain. Ending: End after the overthinking admission around 34:07; do not continue into the next buy-round chat. GAMEPLAY VERIFICATION REQUIRED. Creator/player identity, actual wall geometry, placement, failed escape and outcome are not visually verified. No matching local source was found in the checked Desktop/Downloads listings. One 360p video-only frame access attempt at 00:33:55 failed with HTTP 403 Forbidden; no source frame was obtained. The proposed window is not proof that the placement is inside it: inspect earlier in the round if needed, then fit the complete cause/attempt/payoff within 30 seconds or reject. Do not jump from a later Radiant-brain boast straight to the complaint. Do not invent a death or claim the wall caused one. Context search: Read 00:32:00–00:39:20, including more than 60 seconds on each side. Searched wall/Grim/Radiant across all 644 cleaned cues. Read the earlier 00:18:50–00:22:20 teaching passage: it describes Cypher trip placement, not this Sage wall, so do not attach it as this wall setup. The 00:37:47–00:37:53 Radiant-brain remark is a genuine later wall callback but is not required in the 27-second core review budget. Exclude: Unrelated revenge/revive exchange if unnecessary, later Operator funding chat, later match greetings, Cypher-trip teaching, and spectator aftermath. Optional 37:47 callback must replace other nonessential material, not exceed 30 seconds."
+    },
+    {
+      "id": "EXNk41EaUJk-magnetism-one-shot",
+      "title": "Magnetism ka one-shot: idhar-udhar formula",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 2344,
+          "end": 2350,
+          "purpose": "REVIEW WINDOW: Establish the mock classroom and magnetism lesson."
+        },
+        {
+          "start": 2416,
+          "end": 2430,
+          "purpose": "REVIEW WINDOW: One-shot lesson request, reply and absurd wire/idhar-udhar formula payoff."
+        }
+      ],
+      "total_duration": 20.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: A gaming stream briefly turns into a very questionable physics class. Setup: The captioned voice greets children and announces a magnetism lesson. Build-up: A later line requests a magnetism one-shot, prompting the same mock-teacher persona. Payoff: The answer reduces the lesson to moving a wire here/there and pi-r-squared, then calls it the ultimate formula. Ending: Stop after the ultimate-formula claim; omit the Newton/UPSC continuation. Verbal parody, not physics instruction or a gameplay one-shot. Request may be quoted viewer chat rather than a teammate speaking; exact voices and words are unverified. Make the 66-second source gap between the selected sections apparent. Verify the requested line begins after the unrelated stream-delay sentence; trim at actual speech boundaries. Do not turn a possible ASR error in Newton/Nutan into another joke. Context search: Read 00:38:00–00:41:28, clamped to the 2,488-second source end. This includes over 60 seconds before the first selected line and all available material after the callback. Searched magnetism/formula/one-shot/Newton across the entire 644-cue source. Initial formula at 39:10–39:20 and the later request are one recurring mock-class situation, not separate clips. The later request already prompts the repeated explanation; use the initial topic introduction without repeating both full explanations. Exclude: Stream-delay/restart discussion, GTA chat between the sections, repeated initial full formula, Newton/UPSC continuation and the unrelated later behind-you/death line."
+    }
+  ]
+}

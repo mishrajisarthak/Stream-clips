@@ -1,0 +1,39 @@
+{
+  "stream_id": "6TtUCq7nidE",
+  "clips": [
+    {
+      "id": "6TtUCq7nidE-immortal-zero",
+      "title": "Immortal Zero? Naya rank bana diya",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 1204,
+          "end": 1221,
+          "purpose": "REVIEW WINDOW: Other-account/skin context, Immortal Zero carry promise and immediate new-rank response."
+        }
+      ],
+      "total_duration": 17.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: A confident carry promise comes with a rank that sounds newly invented. Setup: The conversation discusses skins on another account and playing this account for an Iron buddy. Build-up: A voice promises to carry with Immortal Zero. Payoff: The immediate response points out that this has created a new rank. Ending: End after the new-rank response, before the next peek/gameplay calls. Keep both the boast and reply. The joke is the rank wording; do not claim an actual official Immortal Zero rank, verified account rank, smurfing or a demonstrated carry outcome. Creator/teammate identities and exact English wording remain unverified. Do not attach an unrelated later death or zero-kill scoreboard to manufacture a reversal. Context search: Read 00:16:40–00:21:40 and 00:19:00–00:21:30; the selected 20:04–20:21 passage has over 60 seconds of context on both sides. Searched Immortal/zero/coach/classes throughout all 1,515 cleaned cues. Earlier coach exchanges at 11–12 and 18–19 minutes provide related lobby banter but are not needed to understand the specific invented-rank response. Later zero-kill remarks at 32–33 and 1:58 are different conversations and are not evidence of this promise failing. Exclude: Earlier ace failure, extended coaching discussion, stream promotion, later peek calls and unrelated zero-kill conversations."
+    },
+    {
+      "id": "6TtUCq7nidE-papa-heal-password",
+      "title": "Heal chahiye? Pehle Papa bolo",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 6740,
+          "end": 6763,
+          "purpose": "REVIEW WINDOW: Missed-heal complaint, practical reply, Papa-heal condition and our-principle acceptance."
+        }
+      ],
+      "total_duration": 23.0,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "TIMESTAMPS/CONTEXT ONLY. Review windows, not verified extraction boundaries. Exact dialogue and speakers unknown; opening/closing fields intentionally empty. Hook: An ordinary heal complaint gets a ridiculous extra requirement. Setup: Someone says the situation would have been different if a heal had arrived. Build-up: A reply says the person was on the other side, then another line adds a condition to asking. Payoff: The player must first say Papa, heal me; a voice accepts this as its principle. Ending: End after the principle line around 1:52:41, before the renewed distance argument. Preserve the complaint, reply, condition and acceptance as one verbal story. The exact speaker of each line, whether Papa is addressed to the healer and the in-game Medic/Baba identities need audio/source confirmation. This does not assert that a heal was available or that its absence caused a death. If illustrating those claims, GAMEPLAY VERIFICATION REQUIRED: inspect positions, heal availability and the actual encounter first. Context search: Read 01:50:50–01:53:55 and 01:51:10–01:53:50, exceeding 60 seconds before/after the selected passage. Searched Papa/principle/heal through all 1,515 cues. Earlier Medic exchanges in another portion of the source are not spliced into this conversation. The local 1:51:53 Medic/Baba call and 1:52:20 complaint establish the immediate subject; the later 1:52:47 distance disagreement repeats the practical excuse rather than improving the punchline. Exclude: Preceding clutch gameplay unless actually needed, renewed too-far argument after 1:52:47, next-round deaths and later spike/direction complaint."
+    }
+  ]
+}

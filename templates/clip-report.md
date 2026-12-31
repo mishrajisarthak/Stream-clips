@@ -44,3 +44,8 @@ Speaker identities: VERIFIED_IDENTITIES_OR_UNKNOWN
 ### Pre-publication review
 
 Complete the creator's quality checklist in EDITORIAL_WORKFLOW.md before publication. Numeric validation alone does not establish editorial quality. Remove these template placeholders from actual reports.
+
+
+## Compact use
+
+Keep the required fields above, but use one-line story beats, 2–3 short context lines and one necessary verification note; shared evidence, unknown dialogue/speakers and context-search notes may appear once per source. Avoid repeating the same explanation across sections. See the latest compact preference in CLIP_PREFERENCES.md.

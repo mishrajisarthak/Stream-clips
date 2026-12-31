@@ -8,6 +8,7 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2026-12-30 | [God of War 3 part 2 — 2 compact review candidates](streams/2026-12-30_god-of-war-3-part-2_FWTH0ctBrWw/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/FWTH0ctBrWw/maxresdefault.jpg)](https://www.youtube.com/watch?v=FWTH0ctBrWw) |
 | 2026-12-29 | [Gow 3 time —Gow live — 4 review candidates](streams/2026-12-29_gow-3-time_A-RNI_Sviws/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/A-RNI_Sviws/maxresdefault.jpg)](https://www.youtube.com/watch?v=A-RNI_Sviws) |
 | 2026-12-29 | [Itna Accha Khelke Bhi Jeet Nahi Paaya 😭 — 1 review candidates](streams/2026-12-29_itna-accha-khelke-bhi-jeet-nahi-paaya_wmBVq_FL9SM/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi_webp/wmBVq_FL9SM/maxresdefault.webp)](https://www.youtube.com/watch?v=wmBVq_FL9SM) |
 | 2026-12-28 | [Aa jao sab ko krte hai flash lessgu —— Valorant Live — 2 review candidates](streams/2026-12-28_aa-jao-sab-ko-krte-hai-flash_EXNk41EaUJk/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/EXNk41EaUJk/maxresdefault.jpg)](https://www.youtube.com/watch?v=EXNk41EaUJk) |

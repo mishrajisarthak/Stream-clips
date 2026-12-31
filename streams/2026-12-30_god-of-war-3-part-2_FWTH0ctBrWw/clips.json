@@ -1,0 +1,44 @@
+{
+  "stream_id": "FWTH0ctBrWw",
+  "clips": [
+    {
+      "id": "FWTH0ctBrWw-kratos-teacher-excuse",
+      "title": "Kratos ko maine train kiya… trainer ka kya?",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 2842,
+          "end": 2853,
+          "purpose": "REVIEW WINDOW: Claim credit for training Kratos."
+        },
+        {
+          "start": 2867,
+          "end": 2880,
+          "purpose": "REVIEW WINDOW: Trainer roast and proud-teacher comeback."
+        }
+      ],
+      "total_duration": 24,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "The captioned speaker claims it trained Kratos, gets teased that the trainer did not train itself, then says a teacher is happy when students surpass it; end on that defence, excluding the following labour/PC chat. Caption-only review windows: exact voices, quoted-chat status and words are unverified; make the 14-second source skip apparent, and do not assert actual gameplay skill or literal training."
+    },
+    {
+      "id": "FWTH0ctBrWw-110-percent-fall-prediction",
+      "title": "110% giregi… prediction ka kya hua?",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 3216,
+          "end": 3240,
+          "purpose": "REVIEW WINDOW: Identify target, retain actual interaction, 110% fall prediction and complaint when it apparently fails."
+        }
+      ],
+      "total_duration": 24,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "The captioned voice predicts the reclining figure will definitely fall, then complains that its assumptions are being ruined; end on the complaint before the later I-knew-it line. GAMEPLAY VERIFICATION REQUIRED: a video-only frame request failed HTTP 403; check the target, actual interaction and outcome within this window or expand within the 30-second cap and reject if the complete cause cannot fit."
+    }
+  ]
+}

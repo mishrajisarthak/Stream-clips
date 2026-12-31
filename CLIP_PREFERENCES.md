@@ -61,3 +61,8 @@ Calculate durations programmatically and run `python tools/validate_clips.py pat
 Before pushing, confirm a new viewer can understand the joke; the original setup and gameplay cause are included; earlier setups and later callbacks were searched; one story is not split unnecessarily; every segment earns its place; the ending is strong; cuts are directly extractable at the stated precision; the finished budget is within 30 seconds; and all unverified evidence is labelled honestly. Do not push an unreviewed draft or claim these editorial checks passed merely because the validator passes. When a necessary video check cannot be completed, a clearly labelled review candidate may be published instead of a verified cut.
 
 Keep reports concise. Preserve existing user work and GitHub structure. The daily automation remains at **4 AM IST**. This update applies prospectively; older reports and legacy JSON are not silently reanalysed or rewritten. It does not authorise publishing videos to social platforms.
+
+
+## Latest creator preference: compact handoffs
+
+Keep future reports short to conserve usage: timestamps and total duration, 2–3 short context lines for participants/setup/payoff, and one brief verification note when needed. Retain required Markdown/JSON fields with single-line story beats; do not repeat the same explanation in every field. Put shared evidence, unknown exact dialogue/speakers and context-search notes once per source. JSON editor_notes should contain 2–3 concise sentences sufficient for the next editor. Continue the full context searches and essential gameplay checks; brevity must preserve cause, attempt and outcome. Apply prospectively; do not rewrite historical reports for length.

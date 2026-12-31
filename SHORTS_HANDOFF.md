@@ -39,3 +39,8 @@ python tools/validate_clips.py path/to/clips.json --source-duration 16268
 The number after `--source-duration` is an example; use the actual source runtime. Validate the rendered video separately, including real duration, complete words, joins, action visibility and audible dialogue. Passing JSON validation does not verify the joke or footage.
 
 Deliver an actual playable video only after rendering and checking it. Clearly distinguish an unverified candidate, rough cut and finished Short. Do not publish videos to social platforms without the creator's explicit authorisation. Keep full source videos, transcripts, private paths and credentials out of this public report repository.
+
+
+## Compact handoff update
+
+Follow the latest compact-report preference in CLIP_PREFERENCES.md: retain essential story, cut purposes and uncertainty in a few lines; keep shared evidence notes once per source and JSON editor_notes to 2–3 concise sentences. Existing historical reports retain their original length and verification status.

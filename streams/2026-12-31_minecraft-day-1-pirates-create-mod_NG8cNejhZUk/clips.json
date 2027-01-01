@@ -1,0 +1,56 @@
+{
+  "stream_id": "NG8cNejhZUk",
+  "clips": [
+    {
+      "id": "NG8cNejhZUk-whale-friend",
+      "title": "Whale bhi meri dost nahi?",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 657,
+          "end": 674,
+          "purpose": "REVIEW WINDOW: Friendship/help request and immediate lonely self-roast."
+        }
+      ],
+      "total_duration": 17,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Keep the help request, friendship reversal and am-I-so-bad reaction together, ending before the later loot/food complaints. Caption-only review: confirm the whale referent, speaker and words; no actual creature behaviour or death cause has been verified."
+    },
+    {
+      "id": "NG8cNejhZUk-physics-class-detour",
+      "title": "Minecraft se seedha Physics class",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 2318,
+          "end": 2341,
+          "purpose": "REVIEW WINDOW: Manual work problem, energy explanation, teacher persona and apology for digressing."
+        }
+      ],
+      "total_duration": 23,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Preserve the manual-work premise, hydropower/energy line, classroom voice and immediate apology; end before crafting resumes. Caption-only review windows: exact words and voice switches remain unverified; do not present the parody as a verified technical lesson."
+    },
+    {
+      "id": "NG8cNejhZUk-magic-demo-recovery",
+      "title": "Jadoo dekho… beizzati ho rahi hai!",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 2383,
+          "end": 2413,
+          "purpose": "REVIEW WINDOW: Promise magic, retain the actual attempt, embarrassment and It works recovery."
+        }
+      ],
+      "total_duration": 30,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "GAMEPLAY VERIFICATION REQUIRED: inspect water flow, machine, actual attempt and recovery; no corresponding footage was verified. Keep the embarrassment and It works ending in this 30-second review window; include any earlier essential setup within the same cap or reject rather than omitting the attempt."
+    }
+  ]
+}

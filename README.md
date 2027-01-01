@@ -8,6 +8,7 @@ Reports include timestamped playback links, dialogue, suggested cut points and r
 
 | Publication date | Stream and reports | Thumbnail |
 | --- | --- | --- |
+| 2027-01-01 | [Naya Saal Aap logo ke Saath! 🎉 — God of War 3 → Valorant LIVE — 2 review candidates](streams/2027-01-01_naya-saal-gow-valorant-live_hSRyD1adkY0/README.md) | [![Thumbnail](https://i.ytimg.com/vi/hSRyD1adkY0/maxresdefault.jpg)](https://www.youtube.com/watch?v=hSRyD1adkY0) |
 | 2026-12-31 | [Minecraft Day 1 Mein PIRATES Se Panga Le Liya!😭😭 — Create Mod #1million — 3 review candidates](streams/2026-12-31_minecraft-day-1-pirates-create-mod_NG8cNejhZUk/README.md) | [![Thumbnail](https://i.ytimg.com/vi/NG8cNejhZUk/maxresdefault.jpg)](https://www.youtube.com/watch?v=NG8cNejhZUk) |
 | 2026-12-31 | [2026 was f*cked up ,My plans for 2027 — 1 review candidates](streams/2026-12-31_2026-plans-for-2027_wC9H3lKooxA/README.md) | [![Thumbnail](https://i.ytimg.com/vi_webp/wC9H3lKooxA/maxresdefault.webp)](https://www.youtube.com/watch?v=wC9H3lKooxA) |
 | 2026-12-30 | [God of War 3 part 2 — 2 compact review candidates](streams/2026-12-30_god-of-war-3-part-2_FWTH0ctBrWw/README.md) | [![Stream thumbnail](https://i.ytimg.com/vi/FWTH0ctBrWw/maxresdefault.jpg)](https://www.youtube.com/watch?v=FWTH0ctBrWw) |

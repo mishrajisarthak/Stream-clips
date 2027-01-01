@@ -1,0 +1,39 @@
+{
+  "stream_id": "hSRyD1adkY0",
+  "clips": [
+    {
+      "id": "hSRyD1adkY0-own-reel-digestion",
+      "title": "Apni reel dekhe bina khana nahi pachta!",
+      "priority": "high",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 3411,
+          "end": 3422,
+          "purpose": "REVIEW WINDOW: Explain the distraction, admit watching own reel and give the digestion punchline."
+        }
+      ],
+      "total_duration": 11,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "The captioned speaker explains watching its own reel by joking that food will not digest otherwise; stop after the repeated viewing admission, before dance chatter. Caption-only review: exact audio, voice attribution and speech boundaries are unknown, so opening/closing fields are intentionally empty."
+    },
+    {
+      "id": "hSRyD1adkY0-skins-account-email-tease",
+      "title": "Skins wala account… email bhool gaye?",
+      "priority": "medium",
+      "verification": "unverified",
+      "segments": [
+        {
+          "start": 10450,
+          "end": 10469,
+          "purpose": "REVIEW WINDOW: Long-unused skins account, email-memory tease and amiri response."
+        }
+      ],
+      "total_duration": 19,
+      "opening_dialogue": "",
+      "closing_dialogue": "",
+      "editor_notes": "Keep the long-unused-skins-account statement, email-memory tease and immediate amiri response as one local conversation, ending before agent talk. Exact voices, words and account facts are unverified; do not splice the earlier found-my-old-email line into this story because its speaker/account connection is uncertain, or claim the player is currently locked out."
+    }
+  ]
+}
